@@ -1,6 +1,24 @@
 {
-  "generated_at": "2026-11-28T03:37:50Z",
+  "generated_at": "2026-11-28T12:32:41Z",
   "articles": [
+    {
+      "source": "BBC World",
+      "title": "Argentina's bid to stop Falkland Islands oil drilling rejected",
+      "url": "https://www.bbc.co.uk/news/articles/c84gnq3qq9rno?at_medium=RSS&at_campaign=rss",
+      "summary": "A joint venture between UK-Israeli companies is set to start exploring for oil and gas, but Argentina sought to block it as part of its clai…",
+      "published_at": "2026-11-28T12:15:45Z",
+      "country_code": "GB",
+      "country_name": "United Kingdom"
+    },
+    {
+      "source": "BBC World",
+      "title": "Two staff killed in Israeli strike on Gaza medical clinic, MSF says",
+      "url": "https://www.bbc.co.uk/news/articles/cm5y10yydln3o?at_medium=RSS&at_campaign=rss",
+      "summary": "The Israeli military says it targeted \"Hamas terrorists\" in the strike which has been condemned by the World Health Organization.",
+      "published_at": "2026-11-28T10:34:58Z",
+      "country_code": "PS",
+      "country_name": "Palestine"
+    },
     {
       "source": "BBC US & Canada",
       "title": "Hundreds of thousands still without power a day after US slammed with Thanksgiving storms",
@@ -12,7 +30,7 @@
     },
     {
       "source": "BBC World",
-      "title": "Nigeria's 'ultimate hard man' who become an online meme",
+      "title": "Nigeria's acting legend who was loved across Africa and beyond",
       "url": "https://www.bbc.co.uk/news/articles/cm3vg3lkrk03o?at_medium=RSS&at_campaign=rss",
       "summary": "Before becoming a household name in the Nigerian film industry, Edochie built a career in broadcasting.",
       "published_at": "2026-11-28T01:20:35Z",
@@ -21,7 +39,7 @@
     },
     {
       "source": "BBC World",
-      "title": "A clinic is reassessing people with ADHD and autism diagnoses - but critics fear it could deepen stigma",
+      "title": "A clinic is offering to reassess ADHD and autism diagnoses - and hundreds of people are interested",
       "url": "https://www.bbc.co.uk/news/articles/cr9309nyg2vno?at_medium=RSS&at_campaign=rss",
       "summary": "While many people find a diagnosis for ADHD or autism affirming, a government-funded clinic in Sweden is re-assessing people who feel it doe…",
       "published_at": "2026-11-28T00:05:17Z",
@@ -83,7 +101,7 @@
       "country_name": "United States"
     },
     {
-      "source": "BBC World",
+      "source": "BBC Europe",
       "title": "Brazil pushes back on Macron calling its meat 'doped'",
       "url": "https://www.bbc.co.uk/news/articles/c6rrg28npvzeo?at_medium=RSS&at_campaign=rss",
       "summary": "France's president made the comment while speaking to French farming representatives, months after the EU banned Brazil beef and poultry pro…",
@@ -92,7 +110,7 @@
       "country_name": "France"
     },
     {
-      "source": "BBC World",
+      "source": "BBC Europe",
       "title": "Rare turtles found inside baggage at Amsterdam airport",
       "url": "https://www.bbc.co.uk/news/articles/cm5y1380q3vgo?at_medium=RSS&at_campaign=rss",
       "summary": "The endangered reptiles were bound with duct tape to prevent them moving, officials say.",
@@ -110,7 +128,7 @@
       "country_name": "Spain"
     },
     {
-      "source": "BBC World",
+      "source": "BBC Europe",
       "title": "Italy's former police chief rejected mafia inquiry allegations before death",
       "url": "https://www.bbc.co.uk/news/articles/c69q8yjj1v0po?at_medium=RSS&at_campaign=rss",
       "summary": "The contents of an eight-page letter by Gianni De Gennaro have been revealed days after his body was found at his Tuscany home.",
@@ -137,13 +155,22 @@
       "country_name": "Spain"
     },
     {
-      "source": "BBC World",
+      "source": "BBC Middle East",
       "title": "Inside Saudi Arabia, Houthi attacks test kingdom's image of security",
       "url": "https://www.bbc.co.uk/news/articles/c6ly7jgv7jzdo?at_medium=RSS&at_campaign=rss",
       "summary": "Despite the strikes, markets and restaurants in Riyadh remain busy as residents express trust in the government to protect them.",
       "published_at": "2026-11-27T06:04:51Z",
       "country_code": "SA",
       "country_name": "Saudi Arabia"
+    },
+    {
+      "source": "BBC Europe",
+      "title": "Leaders clash in final Spain election debate as housing dominates run-in",
+      "url": "https://www.bbc.co.uk/news/articles/ckr5gr4g8gn5o?at_medium=RSS&at_campaign=rss",
+      "summary": "The struggle many face in buying a home has been the biggest issue of a bitter campaign.",
+      "published_at": "2026-11-27T06:03:39Z",
+      "country_code": "ES",
+      "country_name": "Spain"
     },
     {
       "source": "BBC Asia",
@@ -725,19 +752,19 @@
       "news_count": 7
     },
     {
+      "country_code": "ES",
+      "country_name": "Spain",
+      "news_count": 5
+    },
+    {
       "country_code": "FR",
       "country_name": "France",
       "news_count": 5
     },
     {
-      "country_code": "ES",
-      "country_name": "Spain",
-      "news_count": 4
-    },
-    {
       "country_code": "GB",
       "country_name": "United Kingdom",
-      "news_count": 4
+      "news_count": 5
     },
     {
       "country_code": "RU",
@@ -757,6 +784,11 @@
     {
       "country_code": "NG",
       "country_name": "Nigeria",
+      "news_count": 3
+    },
+    {
+      "country_code": "PS",
+      "country_name": "Palestine",
       "news_count": 3
     },
     {
@@ -787,11 +819,6 @@
     {
       "country_code": "PE",
       "country_name": "Peru",
-      "news_count": 2
-    },
-    {
-      "country_code": "PS",
-      "country_name": "Palestine",
       "news_count": 2
     },
     {
