@@ -1,6 +1,24 @@
 {
-  "generated_at": "2026-11-29T09:37:22Z",
+  "generated_at": "2026-11-29T18:22:39Z",
   "articles": [
+    {
+      "source": "BBC World",
+      "title": "Why Spain's election is so important",
+      "url": "https://www.bbc.co.uk/news/videos/cke8905v712no?at_medium=RSS&at_campaign=rss",
+      "summary": "Millions of Spaniards are heading to the polls in an election that could see the far-right return to power.",
+      "published_at": "2026-11-29T08:41:47Z",
+      "country_code": "ES",
+      "country_name": "Spain"
+    },
+    {
+      "source": "BBC World",
+      "title": "Bondi Beach shooting hero awarded top bravery honour in Australia",
+      "url": "https://www.bbc.co.uk/news/articles/cmge320wven1o?at_medium=RSS&at_campaign=rss",
+      "summary": "Ahmed al Ahmed tackled and disarmed one of the gunmen during the Bondi Beach shooting in Sydney last December.",
+      "published_at": "2026-11-29T05:44:25Z",
+      "country_code": "AU",
+      "country_name": "Australia"
+    },
     {
       "source": "BBC World",
       "title": "Taiwan's opposition fends off Beijing critic to hold Taipei mayoralty",
@@ -11,7 +29,7 @@
       "country_name": "China"
     },
     {
-      "source": "BBC Africa",
+      "source": "BBC World",
       "title": "Can Kenya's rising political star turn popularity into a presidential bid?",
       "url": "https://www.bbc.co.uk/news/articles/cj20v5wg3ezno?at_medium=RSS&at_campaign=rss",
       "summary": "The 44-year-old politician has gained a youthful following for his fierce criticism of President William Ruto.",
@@ -74,7 +92,7 @@
       "country_name": "Nigeria"
     },
     {
-      "source": "BBC World",
+      "source": "BBC Asia",
       "title": "Behind China's spectacular rise, voices who defied it say they are being drowned out",
       "url": "https://www.bbc.co.uk/news/articles/cme3d4y094x7o?at_medium=RSS&at_campaign=rss",
       "summary": "China's immense clout now also has the flex of soft power. Critics and dissidents say their voices are being drowned out.",
@@ -92,7 +110,7 @@
       "country_name": "Nigeria"
     },
     {
-      "source": "BBC World",
+      "source": "BBC Europe",
       "title": "Weary of war but with no sign of backing down, Kyiv faces another punishing winter",
       "url": "https://www.bbc.co.uk/news/articles/c3pw4yrr8kz9o?at_medium=RSS&at_campaign=rss",
       "summary": "Ukraine settles in for another devastating winter as the questions persists: how will it all end?",
@@ -173,7 +191,7 @@
       "country_name": "Ukraine"
     },
     {
-      "source": "BBC World",
+      "source": "BBC Europe",
       "title": "'It's impossible': Spain's young people on housing ahead of Sunday's election",
       "url": "https://www.bbc.co.uk/news/videos/cm9w9y8947xqo?at_medium=RSS&at_campaign=rss",
       "summary": "Europe correspondent Nick Beake speaks to one couple kept apart by high rents in Valencia.",
@@ -506,15 +524,6 @@
       "country_name": "France"
     },
     {
-      "source": "BBC Europe",
-      "title": "'Danger seems greater all the time': Ukrainians search for missing after Russian strikes",
-      "url": "https://www.bbc.co.uk/news/videos/cre3dvd1k9y1o?at_medium=RSS&at_campaign=rss",
-      "summary": "The BBC's Sarah Rainsford reports from the scene of a collapsed residential building in Ukraine's Kyiv region.",
-      "published_at": "2026-11-22T22:37:43Z",
-      "country_code": "UA",
-      "country_name": "Ukraine"
-    },
-    {
       "source": "BBC Africa",
       "title": "South Africa beaten by Ireland but still qualify for final",
       "url": "https://www.bbc.co.uk/sport/rugby-union/articles/cqe9k2v4xjeko?at_medium=RSS&at_campaign=rss",
@@ -745,7 +754,7 @@
     {
       "country_code": "ES",
       "country_name": "Spain",
-      "news_count": 5
+      "news_count": 6
     },
     {
       "country_code": "GB",
@@ -783,11 +792,6 @@
       "news_count": 3
     },
     {
-      "country_code": "UA",
-      "country_name": "Ukraine",
-      "news_count": 3
-    },
-    {
       "country_code": "CA",
       "country_name": "Canada",
       "news_count": 2
@@ -816,6 +820,16 @@
       "country_code": "TR",
       "country_name": "Turkey",
       "news_count": 2
+    },
+    {
+      "country_code": "UA",
+      "country_name": "Ukraine",
+      "news_count": 2
+    },
+    {
+      "country_code": "AU",
+      "country_name": "Australia",
+      "news_count": 1
     },
     {
       "country_code": "KE",
