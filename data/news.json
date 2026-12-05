@@ -1,12 +1,39 @@
 {
-  "generated_at": "2026-12-05T04:32:52Z",
+  "generated_at": "2026-12-05T13:54:58Z",
   "articles": [
     {
-      "source": "BBC US & Canada",
+      "source": "BBC World",
       "title": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
       "url": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss",
       "summary": "Donald Trump says the pilot \"is in great shape\" and \"nobody knows exactly what happened to the plane\".",
-      "published_at": "2026-12-05T03:57:42Z",
+      "published_at": "2026-12-05T12:28:39Z",
+      "country_code": "US",
+      "country_name": "United States"
+    },
+    {
+      "source": "BBC World",
+      "title": "Five killed and foreign hostages seized in militant attack on Pakistan mine",
+      "url": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
+      "summary": "Australians and South Africans are reportedly among the hostages at the Reko Diq mining project in Balochistan.",
+      "published_at": "2026-12-05T11:46:11Z",
+      "country_code": "PK",
+      "country_name": "Pakistan"
+    },
+    {
+      "source": "BBC World",
+      "title": "Highway tunnel fire in China kills 26, state media reports",
+      "url": "https://www.bbc.co.uk/news/articles/cmg46g5657e6o?at_medium=RSS&at_campaign=rss",
+      "summary": "A lorry caught fire inside a highway tunnel in a southern province of China, according to state media.",
+      "published_at": "2026-12-05T06:05:38Z",
+      "country_code": "CN",
+      "country_name": "China"
+    },
+    {
+      "source": "BBC US & Canada",
+      "title": "US Ambassador to UN Mike Waltz named as new White House press secretary",
+      "url": "https://www.bbc.co.uk/news/articles/c6894k714nelo?at_medium=RSS&at_campaign=rss",
+      "summary": "Waltz previously served as National Security Advisor but left the role after he mistakenly added a journalist to a sensitive Signal chat.",
+      "published_at": "2026-12-05T05:25:10Z",
       "country_code": "US",
       "country_name": "United States"
     },
@@ -21,15 +48,6 @@
     },
     {
       "source": "BBC World",
-      "title": "US Supreme Court will not stop Fort Hood attacker's execution",
-      "url": "https://www.bbc.co.uk/news/articles/ckr5g7840j06o?at_medium=RSS&at_campaign=rss",
-      "summary": "Nidal Hasan, who killed 13 unarmed soldiers at a Texas base in 2009, is scheduled to face a firing squad on Saturday. He has filled last-min…",
-      "published_at": "2026-12-05T02:00:24Z",
-      "country_code": "US",
-      "country_name": "United States"
-    },
-    {
-      "source": "BBC World",
       "title": "Second US judge blocks Trump's plan to build giant arch",
       "url": "https://www.bbc.co.uk/news/articles/cwg7lymzrx1do?at_medium=RSS&at_campaign=rss",
       "summary": "The judge's order places a temporary ban on construction, adding to another ban already in place from a separate judge.",
@@ -38,16 +56,7 @@
       "country_name": "United States"
     },
     {
-      "source": "BBC World",
-      "title": "BBC boss warns of 'real jeopardy' for UK media as licence fee decision looms",
-      "url": "https://www.bbc.co.uk/news/articles/cm5y1526nr29o?at_medium=RSS&at_campaign=rss",
-      "summary": "There has been a backlash against extending the TV licence to cover streaming services.",
-      "published_at": "2026-12-04T21:32:30Z",
-      "country_code": "GB",
-      "country_name": "United Kingdom"
-    },
-    {
-      "source": "BBC World",
+      "source": "BBC US & Canada",
       "title": "Nvidia shares tumble and US markets slide on ongoing AI concerns",
       "url": "https://www.bbc.co.uk/news/articles/cqgm340l8x41o?at_medium=RSS&at_campaign=rss",
       "summary": "Several key issues in the tech and AI were weighing on investors, driving down key AI shares and broader US markets.",
@@ -65,7 +74,7 @@
       "country_name": "United Kingdom"
     },
     {
-      "source": "BBC World",
+      "source": "BBC Africa",
       "title": "From Adidas to the UN: Why mosaic art is fuelling a row between Morocco and Algeria",
       "url": "https://www.bbc.co.uk/news/articles/cqkg7vww22rmo?at_medium=RSS&at_campaign=rss",
       "summary": "The UN cultural agency recognises the zellige tile as part of Algeria's heritage, despite fierce opposition from Morocco.",
@@ -83,20 +92,11 @@
       "country_name": "Indonesia"
     },
     {
-      "source": "BBC World",
+      "source": "BBC US & Canada",
       "title": "Surprise 6,000 fall in US jobs in November ahead of Fed rate decision",
       "url": "https://www.bbc.co.uk/news/articles/c5y4jgzp8n3mo?at_medium=RSS&at_campaign=rss",
       "summary": "Economists had expected the economy to add 90,000 in the month.",
       "published_at": "2026-12-04T14:59:42Z",
-      "country_code": "US",
-      "country_name": "United States"
-    },
-    {
-      "source": "BBC World",
-      "title": "Wall Street to launch all-night share trading",
-      "url": "https://www.bbc.co.uk/news/articles/c94gnlype6g8o?at_medium=RSS&at_campaign=rss",
-      "summary": "Round the clock trading will kick off this Sunday for five US stock exchanges, including the tech-heavy Nasdaq.",
-      "published_at": "2026-12-04T13:26:00Z",
       "country_code": "US",
       "country_name": "United States"
     },
@@ -119,7 +119,7 @@
       "country_name": "Mexico"
     },
     {
-      "source": "BBC World",
+      "source": "BBC Africa",
       "title": "Young Africans increasingly keen to study and work in China, report shows",
       "url": "https://www.bbc.co.uk/news/articles/cvze7jj07lexo?at_medium=RSS&at_campaign=rss",
       "summary": "Economic and educational opportunities remain key drivers of migration in several African countries.",
@@ -137,7 +137,7 @@
       "country_name": "India"
     },
     {
-      "source": "BBC World",
+      "source": "BBC Asia",
       "title": "Australian grocery giant Woolworths misled customers with fake discounts, court rules",
       "url": "https://www.bbc.co.uk/news/articles/ckgj3wdp62glo?at_medium=RSS&at_campaign=rss",
       "summary": "Australia's supermarket duopoly have come under increasing scrutiny over alleged price gouging and anti-competitive practices.",
@@ -155,7 +155,7 @@
       "country_name": "Venezuela"
     },
     {
-      "source": "BBC World",
+      "source": "BBC US & Canada",
       "title": "Carney abandons 2030 climate target as his major projects bill advances",
       "url": "https://www.bbc.co.uk/news/articles/cmdx1jkl51wlo?at_medium=RSS&at_campaign=rss",
       "summary": "Carney says previous climate goals don't meet current challenges facing Canada, while Bill C-39, which speeds major projects approvals, clea…",
@@ -182,16 +182,7 @@
       "country_name": "United States"
     },
     {
-      "source": "BBC World",
-      "title": "What we learned from Jensen Huang's tense Senate hearing",
-      "url": "https://www.bbc.co.uk/news/videos/cmwy0w15jwe9o?at_medium=RSS&at_campaign=rss",
-      "summary": "During the hearing, senators pressed the Nvidia boss over reports of chip smuggling into China, his extramarital affairs and his reinstateme…",
-      "published_at": "2026-12-03T22:57:43Z",
-      "country_code": "CN",
-      "country_name": "China"
-    },
-    {
-      "source": "BBC World",
+      "source": "BBC Europe",
       "title": "Russia strikes shopping centre as wave of deadly attacks causes chaos in Kyiv",
       "url": "https://www.bbc.co.uk/news/articles/ck879rx3ywxxo?at_medium=RSS&at_campaign=rss",
       "summary": "The volume of drones and missiles has overwhelmed air defences and caused bloodshed in Kyiv.",
@@ -200,7 +191,7 @@
       "country_name": "Russia"
     },
     {
-      "source": "BBC World",
+      "source": "BBC Middle East",
       "title": "Naval chief was killed during Saudi exercise, Syria says, as Houthis claim attack",
       "url": "https://www.bbc.co.uk/news/articles/cmwy8161dg59o?at_medium=RSS&at_campaign=rss",
       "summary": "Syrian officials tell Reuters news agency they were killed in a strike by Yemen's Houthis, who say they attacked two Saudi bases.",
@@ -209,7 +200,7 @@
       "country_name": "Syria"
     },
     {
-      "source": "BBC World",
+      "source": "BBC Asia",
       "title": "China seeks to regulate relationships between humans and robots",
       "url": "https://www.bbc.co.uk/news/articles/ckpdwyxg0nn7o?at_medium=RSS&at_campaign=rss",
       "summary": "The proposed rules aim to stop people falling in love with robots and curb \"excessive emotional companionship\".",
@@ -304,15 +295,6 @@
       "url": "https://www.bbc.co.uk/news/articles/cqe85n2mmkg3o?at_medium=RSS&at_campaign=rss",
       "summary": "The US secretary of state was speaking at a Nato summit in Brussels, as concern mounts among allies that hostile actions could be spreading …",
       "published_at": "2026-12-02T23:41:16Z",
-      "country_code": "US",
-      "country_name": "United States"
-    },
-    {
-      "source": "BBC US & Canada",
-      "title": "Watch: 'The People's Tree' lights up for the season at the US Capitol",
-      "url": "https://www.bbc.co.uk/news/videos/c5j9mykklm23o?at_medium=RSS&at_campaign=rss",
-      "summary": "This year's 76-foot (23.2 meters) tree comes from Idaho's Nez Perce-Clearwater National Forests.",
-      "published_at": "2026-12-02T23:31:13Z",
       "country_code": "US",
       "country_name": "United States"
     },
@@ -807,12 +789,12 @@
     {
       "country_code": "US",
       "country_name": "United States",
-      "news_count": 22
+      "news_count": 20
     },
     {
       "country_code": "GB",
       "country_name": "United Kingdom",
-      "news_count": 7
+      "news_count": 6
     },
     {
       "country_code": "IL",
@@ -937,6 +919,11 @@
     {
       "country_code": "NO",
       "country_name": "Norway",
+      "news_count": 1
+    },
+    {
+      "country_code": "PK",
+      "country_name": "Pakistan",
       "news_count": 1
     },
     {
