@@ -1,14 +1,59 @@
 {
-  "generated_at": "2026-12-06T02:51:17Z",
+  "generated_at": "2026-12-06T11:07:00Z",
   "articles": [
+    {
+      "source": "BBC World",
+      "title": "Crowds gather on Bondi Beach to mark anniversary of mass shooting",
+      "url": "https://www.bbc.co.uk/news/articles/cmy0e526n42jo?at_medium=RSS&at_campaign=rss",
+      "summary": "Thousands are gathering in Sydney to commemorate a year since a deadly mass shooting at a Hanukkah celebration.",
+      "published_at": "2026-12-06T10:51:18Z",
+      "country_code": "AU",
+      "country_name": "Australia"
+    },
+    {
+      "source": "BBC World",
+      "title": "Hamas military chief killed in overnight Gaza strike, says IDF",
+      "url": "https://www.bbc.co.uk/news/articles/cmkgk17zkgqeo?at_medium=RSS&at_campaign=rss",
+      "summary": "The IDF says Nafiz Sabih, the head of Hamas's military wing, was killed \"to remove the threat he posed\".",
+      "published_at": "2026-12-06T09:08:08Z",
+      "country_code": "PS",
+      "country_name": "Palestine"
+    },
     {
       "source": "BBC World",
       "title": "Three foreigners among eight killed in militant attack on Pakistan mine",
       "url": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
       "summary": "Dozens more were held hostage in the attack on the Reko Diq mining project in Balochistan.",
-      "published_at": "2026-12-05T23:09:51Z",
+      "published_at": "2026-12-06T03:21:21Z",
       "country_code": "PK",
       "country_name": "Pakistan"
+    },
+    {
+      "source": "BBC World",
+      "title": "Surfer dies in shark attack in eastern Australia",
+      "url": "https://www.bbc.co.uk/news/articles/cqg7le3xp31eo?at_medium=RSS&at_campaign=rss",
+      "summary": "Police said the remains of a man in his 20s were found during a search and rescue mission at Handkerchief beach in New South Wales.",
+      "published_at": "2026-12-06T03:04:45Z",
+      "country_code": "AU",
+      "country_name": "Australia"
+    },
+    {
+      "source": "BBC World",
+      "title": "BBC speaks to journalist who witnessed Fort Hood firing squad execution",
+      "url": "https://www.bbc.co.uk/news/videos/cm93rw6rx0pqo?at_medium=RSS&at_campaign=rss",
+      "summary": "Nidal Hasan has been executed by a US military firing squad, 17 years after he killed 13 unarmed personnel at the Ford Hood army base in Tex…",
+      "published_at": "2026-12-06T02:39:16Z",
+      "country_code": "US",
+      "country_name": "United States"
+    },
+    {
+      "source": "BBC World",
+      "title": "The Pakistani dramas winning fans in India – despite the divide",
+      "url": "https://www.bbc.co.uk/news/articles/cq0l3x4228y7o?at_medium=RSS&at_campaign=rss",
+      "summary": "Indian viewers are embracing Pakistani dramas, drawn by relatable stories despite growing political tensions.",
+      "published_at": "2026-12-05T23:02:49Z",
+      "country_code": "IN",
+      "country_name": "India"
     },
     {
       "source": "BBC World",
@@ -579,39 +624,12 @@
     },
     {
       "source": "BBC Middle East",
-      "title": "Two Italians killed in strike in Kuwait, as Iran denies responsibility",
-      "url": "https://www.bbc.co.uk/news/articles/c39w9y5dx4k5o?at_medium=RSS&at_campaign=rss",
-      "summary": "The pair were technicians for German company Rheinmetall, according to Italy's foreign ministry.",
-      "published_at": "2026-11-26T21:17:53Z",
-      "country_code": "IT",
-      "country_name": "Italy"
-    },
-    {
-      "source": "BBC Middle East",
-      "title": "Hamas political official and wife among eight Palestinians killed in Israeli strikes on Gaza",
-      "url": "https://www.bbc.co.uk/news/articles/cqvg2n4mzl1jo?at_medium=RSS&at_campaign=rss",
-      "summary": "The killings are the latest from a series of near daily attacks by Israel against what it says are Hamas targets.",
-      "published_at": "2026-11-26T10:14:08Z",
-      "country_code": "IL",
-      "country_name": "Israel"
-    },
-    {
-      "source": "BBC Middle East",
       "title": "Desperate appeals from women on death row in Iran after protests",
       "url": "https://www.bbc.co.uk/news/articles/cm8x0ve4yd7wo?at_medium=RSS&at_campaign=rss",
       "summary": "Female protesters and dissidents are being sentenced to death in numbers not seen for decades, a rights group says.",
       "published_at": "2026-11-26T06:01:58Z",
       "country_code": "IR",
       "country_name": "Iran"
-    },
-    {
-      "source": "BBC Middle East",
-      "title": "Thirty-one killed in massive fire as fuel tanker crashes on Cairo highway",
-      "url": "https://www.bbc.co.uk/news/articles/cqy7rn30v314o?at_medium=RSS&at_campaign=rss",
-      "summary": "Another 21 are injured after the tanker reportedly overturns on a busy ring road in the Egyptian capital.",
-      "published_at": "2026-11-25T22:18:06Z",
-      "country_code": "EG",
-      "country_name": "Egypt"
     },
     {
       "source": "BBC Africa",
@@ -713,7 +731,7 @@
       "country_name": "United States"
     },
     {
-      "source": "BBC Africa",
+      "source": "BBC Middle East",
       "title": "Footage shows derailed carriages after fatal train crash in Egypt",
       "url": "https://www.bbc.co.uk/news/videos/cw78p2km7d94o?at_medium=RSS&at_campaign=rss",
       "summary": "At least seven people died when two trains collided, causing several carriages to derail and fall down an embankment.",
@@ -798,16 +816,11 @@
     {
       "country_code": "US",
       "country_name": "United States",
-      "news_count": 21
+      "news_count": 22
     },
     {
       "country_code": "GB",
       "country_name": "United Kingdom",
-      "news_count": 6
-    },
-    {
-      "country_code": "IL",
-      "country_name": "Israel",
       "news_count": 6
     },
     {
@@ -816,8 +829,23 @@
       "news_count": 5
     },
     {
+      "country_code": "IL",
+      "country_name": "Israel",
+      "news_count": 5
+    },
+    {
+      "country_code": "PS",
+      "country_name": "Palestine",
+      "news_count": 5
+    },
+    {
       "country_code": "CN",
       "country_name": "China",
+      "news_count": 4
+    },
+    {
+      "country_code": "IN",
+      "country_name": "India",
       "news_count": 4
     },
     {
@@ -826,18 +854,13 @@
       "news_count": 4
     },
     {
-      "country_code": "PS",
-      "country_name": "Palestine",
-      "news_count": 4
-    },
-    {
       "country_code": "RU",
       "country_name": "Russia",
       "news_count": 4
     },
     {
-      "country_code": "IN",
-      "country_name": "India",
+      "country_code": "AU",
+      "country_name": "Australia",
       "news_count": 3
     },
     {
@@ -848,11 +871,6 @@
     {
       "country_code": "DZ",
       "country_name": "Algeria",
-      "news_count": 2
-    },
-    {
-      "country_code": "EG",
-      "country_name": "Egypt",
       "news_count": 2
     },
     {
@@ -886,13 +904,13 @@
       "news_count": 2
     },
     {
-      "country_code": "AU",
-      "country_name": "Australia",
+      "country_code": "CA",
+      "country_name": "Canada",
       "news_count": 1
     },
     {
-      "country_code": "CA",
-      "country_name": "Canada",
+      "country_code": "EG",
+      "country_name": "Egypt",
       "news_count": 1
     },
     {
@@ -903,11 +921,6 @@
     {
       "country_code": "FR",
       "country_name": "France",
-      "news_count": 1
-    },
-    {
-      "country_code": "IT",
-      "country_name": "Italy",
       "news_count": 1
     },
     {
