@@ -1,23 +1,32 @@
 {
-  "generated_at": "2026-12-05T21:37:55Z",
+  "generated_at": "2026-12-06T02:51:17Z",
   "articles": [
-    {
-      "source": "BBC World",
-      "title": "US military executes Fort Hood attacker by firing squad",
-      "url": "https://www.bbc.co.uk/news/articles/cv8e0507432jo?at_medium=RSS&at_campaign=rss",
-      "summary": "The execution, the first carried out by the US military since 1961, had been the subject of a years-long legal battle.",
-      "published_at": "2026-12-05T21:02:42Z",
-      "country_code": "US",
-      "country_name": "United States"
-    },
     {
       "source": "BBC World",
       "title": "Three foreigners among eight killed in militant attack on Pakistan mine",
       "url": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
       "summary": "Dozens more were held hostage in the attack on the Reko Diq mining project in Balochistan.",
-      "published_at": "2026-12-05T20:30:55Z",
+      "published_at": "2026-12-05T23:09:51Z",
       "country_code": "PK",
       "country_name": "Pakistan"
+    },
+    {
+      "source": "BBC World",
+      "title": "Watch: What we know about attack on Pakistan mine",
+      "url": "https://www.bbc.co.uk/news/videos/cqy7rjm7gz73o?at_medium=RSS&at_campaign=rss",
+      "summary": "Three foreign nationals and five Pakistanis have been killed in a militant attack on a mining project in Balochistan region of Pakistan, aut…",
+      "published_at": "2026-12-05T22:59:01Z",
+      "country_code": "PK",
+      "country_name": "Pakistan"
+    },
+    {
+      "source": "BBC World",
+      "title": "US military executes Fort Hood attacker by firing squad",
+      "url": "https://www.bbc.co.uk/news/articles/cv8e0507432jo?at_medium=RSS&at_campaign=rss",
+      "summary": "The execution, the first carried out by the US military since 1961, had been the subject of a years-long legal battle.",
+      "published_at": "2026-12-05T21:48:29Z",
+      "country_code": "US",
+      "country_name": "United States"
     },
     {
       "source": "BBC World",
@@ -90,15 +99,6 @@
       "published_at": "2026-12-04T16:52:39Z",
       "country_code": "DZ",
       "country_name": "Algeria"
-    },
-    {
-      "source": "BBC World",
-      "title": "How deadly riots in Indonesia's Papua region unfolded",
-      "url": "https://www.bbc.co.uk/news/videos/c6930vzq79l3o?at_medium=RSS&at_campaign=rss",
-      "summary": "Police say at least 62 people were killed and more than 50 of them were civilians.",
-      "published_at": "2026-12-04T16:00:32Z",
-      "country_code": "ID",
-      "country_name": "Indonesia"
     },
     {
       "source": "BBC US & Canada",
@@ -236,7 +236,7 @@
       "country_name": "United Kingdom"
     },
     {
-      "source": "BBC World",
+      "source": "BBC US & Canada",
       "title": "Watch: Key moments from Jensen Huang’s first public US Senate hearing",
       "url": "https://www.bbc.co.uk/news/videos/c699ek1l3ge3o?at_medium=RSS&at_campaign=rss",
       "summary": "The Nvidia CEO was pressed over reports of the company's chips being diverted to China and what he know about Alice Huang, the suspected Chi…",
@@ -871,6 +871,11 @@
       "news_count": 2
     },
     {
+      "country_code": "PK",
+      "country_name": "Pakistan",
+      "news_count": 2
+    },
+    {
       "country_code": "SY",
       "country_name": "Syria",
       "news_count": 2
@@ -901,11 +906,6 @@
       "news_count": 1
     },
     {
-      "country_code": "ID",
-      "country_name": "Indonesia",
-      "news_count": 1
-    },
-    {
       "country_code": "IT",
       "country_name": "Italy",
       "news_count": 1
@@ -928,11 +928,6 @@
     {
       "country_code": "NO",
       "country_name": "Norway",
-      "news_count": 1
-    },
-    {
-      "country_code": "PK",
-      "country_name": "Pakistan",
       "news_count": 1
     },
     {
