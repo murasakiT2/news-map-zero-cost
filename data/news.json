@@ -1,6 +1,51 @@
 {
-  "generated_at": "2026-12-07T01:20:37Z",
+  "generated_at": "2026-12-07T10:03:01Z",
   "articles": [
+    {
+      "source": "BBC World",
+      "title": "South Africa's ports face fresh disruption after cyber threat",
+      "url": "https://www.bbc.co.uk/news/articles/c3y0x1q0yl8go?at_medium=RSS&at_campaign=rss",
+      "summary": "The threat has been contained but it will likely add more pressure to a struggling port network.",
+      "published_at": "2026-12-07T08:37:10Z",
+      "country_code": "ZA",
+      "country_name": "South Africa"
+    },
+    {
+      "source": "BBC World",
+      "title": "Zelensky warns UK that Russia 'hates you'",
+      "url": "https://www.bbc.co.uk/news/articles/crwy4j7yvw4do?at_medium=RSS&at_campaign=rss",
+      "summary": "During a visit to the UK Ukraine's president says Russia will increase its hybrid attacks and target the financial markets.",
+      "published_at": "2026-12-07T07:41:57Z",
+      "country_code": "GB",
+      "country_name": "United Kingdom"
+    },
+    {
+      "source": "BBC World",
+      "title": "Search for missing MH370 plane resumes as families cling to hope for answers",
+      "url": "https://www.bbc.co.uk/news/articles/cmz9d05ypvzqo?at_medium=RSS&at_campaign=rss",
+      "summary": "The Malaysia Airlines jet vanished in 2014, sparking one of the largest search operations in aviation history.",
+      "published_at": "2026-12-07T07:39:15Z",
+      "country_code": "MY",
+      "country_name": "Malaysia"
+    },
+    {
+      "source": "BBC World",
+      "title": "Pakistan accuses India's spy agency of masterminding copper mine attack",
+      "url": "https://www.bbc.co.uk/news/articles/c60rkxvdvp54o?at_medium=RSS&at_campaign=rss",
+      "summary": "India has rejected claims of its involvement in the attack, which saw eight killed, as \"baseless\".",
+      "published_at": "2026-12-07T07:27:16Z",
+      "country_code": "IN",
+      "country_name": "India"
+    },
+    {
+      "source": "BBC World",
+      "title": "New 23-hour-a-day Wall Street trading kicks off in Asia",
+      "url": "https://www.bbc.co.uk/news/articles/cm7025epy6n3o?at_medium=RSS&at_campaign=rss",
+      "summary": "Investors in key Asian financial hubs can now more easily trade US shares during their own working day.",
+      "published_at": "2026-12-07T04:25:00Z",
+      "country_code": "US",
+      "country_name": "United States"
+    },
     {
       "source": "BBC World",
       "title": "Fighter jet downed near Hormuz was 'friendly fire' incident, US military says",
@@ -12,7 +57,25 @@
     },
     {
       "source": "BBC World",
+      "title": "India wants to be a chip powerhouse. What's standing in its way?",
+      "url": "https://www.bbc.co.uk/news/articles/c54gn3mwgx8no?at_medium=RSS&at_campaign=rss",
+      "summary": "Despite a government push, catching up with Taiwan or South Korea will take time, say experts.",
+      "published_at": "2026-12-07T00:28:13Z",
+      "country_code": "KR",
+      "country_name": "South Korea"
+    },
+    {
+      "source": "BBC World",
       "title": "What hurdles remain for Eisenkot to become Israel's next PM?",
+      "url": "https://www.bbc.co.uk/news/videos/cmx2rveez66ko?at_medium=RSS&at_campaign=rss",
+      "summary": "Gadi Eisenkot told Israel's President Isaac Herzog he is ready to form a government. The BBC's Jon Donnison explains what hurdles remain.",
+      "published_at": "2026-12-06T22:51:59Z",
+      "country_code": "IL",
+      "country_name": "Israel"
+    },
+    {
+      "source": "BBC Middle East",
+      "title": "Watch: What hurdles remain before a new Israeli government forms?",
       "url": "https://www.bbc.co.uk/news/videos/cmx2rveez66ko?at_medium=RSS&at_campaign=rss",
       "summary": "Gadi Eisenkot told Israel's President Isaac Herzog he is ready to form a government. The BBC's Jon Donnison explains what hurdles remain.",
       "published_at": "2026-12-06T22:51:59Z",
@@ -74,7 +137,7 @@
       "country_name": "Australia"
     },
     {
-      "source": "BBC World",
+      "source": "BBC Middle East",
       "title": "Hamas military chief killed in overnight Gaza strike",
       "url": "https://www.bbc.co.uk/news/articles/cmkgk17zkgqeo?at_medium=RSS&at_campaign=rss",
       "summary": "The IDF says Nafez Sabih, the head of Hamas's military wing, was killed \"to remove the threat he posed\".",
@@ -111,6 +174,15 @@
     },
     {
       "source": "BBC World",
+      "title": "Watch: What we know about attack on Pakistan mine",
+      "url": "https://www.bbc.co.uk/news/videos/cqy7rjm7gz73o?at_medium=RSS&at_campaign=rss",
+      "summary": "Three foreign nationals and five Pakistanis have been killed in a militant attack on a mining project in Balochistan region of Pakistan, aut…",
+      "published_at": "2026-12-05T22:59:01Z",
+      "country_code": "PK",
+      "country_name": "Pakistan"
+    },
+    {
+      "source": "BBC World",
       "title": "US military executes Fort Hood attacker by firing squad",
       "url": "https://www.bbc.co.uk/news/articles/cv8e0507432jo?at_medium=RSS&at_campaign=rss",
       "summary": "The execution, the first carried out by the US military since 1961, had been the subject of a years-long legal battle.",
@@ -128,7 +200,7 @@
       "country_name": "United States"
     },
     {
-      "source": "BBC World",
+      "source": "BBC Asia",
       "title": "Highway tunnel fire in China kills 26, state media reports",
       "url": "https://www.bbc.co.uk/news/articles/cmg46g5657e6o?at_medium=RSS&at_campaign=rss",
       "summary": "A lorry caught fire inside a highway tunnel in a southern province of China, according to state media.",
@@ -191,15 +263,6 @@
       "country_name": "United States"
     },
     {
-      "source": "BBC Asia",
-      "title": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
-      "url": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss",
-      "summary": "The Nvidia boss faced an intense grilling from US lawmakers over AI chip smuggling, his affair with an alleged Chinese spy and national secu…",
-      "published_at": "2026-12-04T12:41:08Z",
-      "country_code": "US",
-      "country_name": "United States"
-    },
-    {
       "source": "BBC Latin America",
       "title": "Mayor of Mexico resort town among officials arrested in corruption probe",
       "url": "https://www.bbc.co.uk/news/articles/cm0jxvyw99ygo?at_medium=RSS&at_campaign=rss",
@@ -209,15 +272,6 @@
       "country_name": "Mexico"
     },
     {
-      "source": "BBC Africa",
-      "title": "Young Africans increasingly keen to study and work in China, report shows",
-      "url": "https://www.bbc.co.uk/news/articles/cvze7jj07lexo?at_medium=RSS&at_campaign=rss",
-      "summary": "Economic and educational opportunities remain key drivers of migration in several African countries.",
-      "published_at": "2026-12-04T09:59:28Z",
-      "country_code": "CN",
-      "country_name": "China"
-    },
-    {
       "source": "BBC Asia",
       "title": "Starlink says it has cleared security requirements for India launch",
       "url": "https://www.bbc.co.uk/news/articles/cklyewwqz4peo?at_medium=RSS&at_campaign=rss",
@@ -225,15 +279,6 @@
       "published_at": "2026-12-04T06:38:31Z",
       "country_code": "IN",
       "country_name": "India"
-    },
-    {
-      "source": "BBC Asia",
-      "title": "Australian grocery giant Woolworths misled customers with fake discounts, court rules",
-      "url": "https://www.bbc.co.uk/news/articles/ckgj3wdp62glo?at_medium=RSS&at_campaign=rss",
-      "summary": "Australia's supermarket duopoly have come under increasing scrutiny over alleged price gouging and anti-competitive practices.",
-      "published_at": "2026-12-04T05:10:30Z",
-      "country_code": "AU",
-      "country_name": "Australia"
     },
     {
       "source": "BBC Latin America",
@@ -272,15 +317,6 @@
       "country_name": "United States"
     },
     {
-      "source": "BBC Europe",
-      "title": "Russia strikes shopping centre as wave of deadly attacks causes chaos in Kyiv",
-      "url": "https://www.bbc.co.uk/news/articles/ck879rx3ywxxo?at_medium=RSS&at_campaign=rss",
-      "summary": "The volume of drones and missiles has overwhelmed air defences and caused bloodshed in Kyiv.",
-      "published_at": "2026-12-03T22:21:29Z",
-      "country_code": "RU",
-      "country_name": "Russia"
-    },
-    {
       "source": "BBC Middle East",
       "title": "Naval chief was killed during Saudi exercise, Syria says, as Houthis claim attack",
       "url": "https://www.bbc.co.uk/news/articles/cmwy8161dg59o?at_medium=RSS&at_campaign=rss",
@@ -297,15 +333,6 @@
       "published_at": "2026-12-03T18:53:03Z",
       "country_code": "CN",
       "country_name": "China"
-    },
-    {
-      "source": "BBC Africa",
-      "title": "Ethiopia backs plans for Prime Minister Abiy to become president",
-      "url": "https://www.bbc.co.uk/news/articles/cwkgrj32pmm1o?at_medium=RSS&at_campaign=rss",
-      "summary": "Under the changes, he would be sworn in next April for a six-year term and could stand for re-election once.",
-      "published_at": "2026-12-03T18:50:25Z",
-      "country_code": "ET",
-      "country_name": "Ethiopia"
     },
     {
       "source": "BBC Europe",
@@ -614,15 +641,6 @@
       "country_name": "Nigeria"
     },
     {
-      "source": "BBC Middle East",
-      "title": "Inside Saudi Arabia, Houthi attacks test kingdom's image of security",
-      "url": "https://www.bbc.co.uk/news/articles/c6ly7jgv7jzdo?at_medium=RSS&at_campaign=rss",
-      "summary": "Despite the strikes, markets and restaurants in Riyadh remain busy as residents express trust in the government to protect them.",
-      "published_at": "2026-11-27T06:04:51Z",
-      "country_code": "SA",
-      "country_name": "Saudi Arabia"
-    },
-    {
       "source": "BBC Africa",
       "title": "UK police ruined my life, says Kenyan man wrongly convicted over attack on British couple",
       "url": "https://www.bbc.co.uk/news/articles/cqvg2nlr8kd8o?at_medium=RSS&at_campaign=rss",
@@ -830,12 +848,12 @@
     {
       "country_code": "GB",
       "country_name": "United Kingdom",
-      "news_count": 6
+      "news_count": 7
     },
     {
       "country_code": "IL",
       "country_name": "Israel",
-      "news_count": 6
+      "news_count": 7
     },
     {
       "country_code": "ES",
@@ -853,23 +871,23 @@
       "news_count": 5
     },
     {
+      "country_code": "IN",
+      "country_name": "India",
+      "news_count": 4
+    },
+    {
       "country_code": "AU",
       "country_name": "Australia",
-      "news_count": 4
+      "news_count": 3
     },
     {
       "country_code": "CN",
       "country_name": "China",
-      "news_count": 4
+      "news_count": 3
     },
     {
       "country_code": "RU",
       "country_name": "Russia",
-      "news_count": 4
-    },
-    {
-      "country_code": "IN",
-      "country_name": "India",
       "news_count": 3
     },
     {
@@ -898,6 +916,11 @@
       "news_count": 2
     },
     {
+      "country_code": "PK",
+      "country_name": "Pakistan",
+      "news_count": 2
+    },
+    {
       "country_code": "SY",
       "country_name": "Syria",
       "news_count": 2
@@ -923,11 +946,6 @@
       "news_count": 1
     },
     {
-      "country_code": "ET",
-      "country_name": "Ethiopia",
-      "news_count": 1
-    },
-    {
       "country_code": "FR",
       "country_name": "France",
       "news_count": 1
@@ -943,6 +961,11 @@
       "news_count": 1
     },
     {
+      "country_code": "KR",
+      "country_name": "South Korea",
+      "news_count": 1
+    },
+    {
       "country_code": "MA",
       "country_name": "Morocco",
       "news_count": 1
@@ -953,18 +976,13 @@
       "news_count": 1
     },
     {
+      "country_code": "MY",
+      "country_name": "Malaysia",
+      "news_count": 1
+    },
+    {
       "country_code": "NO",
       "country_name": "Norway",
-      "news_count": 1
-    },
-    {
-      "country_code": "PK",
-      "country_name": "Pakistan",
-      "news_count": 1
-    },
-    {
-      "country_code": "SA",
-      "country_name": "Saudi Arabia",
       "news_count": 1
     },
     {
@@ -980,6 +998,11 @@
     {
       "country_code": "VN",
       "country_name": "Vietnam",
+      "news_count": 1
+    },
+    {
+      "country_code": "ZA",
+      "country_name": "South Africa",
       "news_count": 1
     }
   ]
