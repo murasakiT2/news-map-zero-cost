@@ -1,32 +1,95 @@
 {
-  "generated_at": "2026-12-08T08:57:30Z",
+  "generated_at": "2026-12-08T21:06:31Z",
   "articles": [
     {
       "source": "BBC World",
-      "title": "Germany facing watershed as far-right AfD nears real power for first time",
+      "title": "Executive linked to Megaspeed charged with diverting Nvidia chips worth billions to China",
+      "url": "https://www.bbc.co.uk/news/articles/cm3wg2131z7yo?at_medium=RSS&at_campaign=rss",
+      "summary": "Megaspeed is a Singaporean firm at the heart of the ongoing scandal surrounding Nvidia.",
+      "published_at": "2026-12-08T18:58:15Z",
+      "country_code": "CN",
+      "country_name": "China"
+    },
+    {
+      "source": "BBC US & Canada",
+      "title": "Canada's Conservatives suffer another tough loss, but Carney faces warning signs",
+      "url": "https://www.bbc.co.uk/news/articles/cm2d923dpn64o?at_medium=RSS&at_campaign=rss",
+      "summary": "Mark Carney said he accepted a key defeat of his party in Montreal with \"humility\" after losing a seat to the left-leaning NDP in Monday's s…",
+      "published_at": "2026-12-08T18:04:33Z",
+      "country_code": "CA",
+      "country_name": "Canada"
+    },
+    {
+      "source": "BBC World",
+      "title": "Far right takes power in German state for first time since World War Two",
       "url": "https://www.bbc.co.uk/news/articles/cj5y177legd0o?at_medium=RSS&at_campaign=rss",
-      "summary": "Opponents are scrambling to stop the AfD from forming its first regional government in Saxony-Anhalt.",
-      "published_at": "2026-12-08T08:30:45Z",
+      "summary": "Germany's chancellor warns of a \"profound turning-point\" after the AfD's Ulrich Siegmund becomes leader of Saxony-Anhalt.",
+      "published_at": "2026-12-08T16:56:50Z",
       "country_code": "DE",
       "country_name": "Germany"
     },
     {
-      "source": "BBC Africa",
-      "title": "Zimbabwe brings home remains of 12 ancestors from UK",
-      "url": "https://www.bbc.co.uk/news/articles/cv4gn0zj4zelo?at_medium=RSS&at_campaign=rss",
-      "summary": "Officials are examining historic records and consulting traditional leaders to identify the remains.",
-      "published_at": "2026-12-08T08:09:19Z",
-      "country_code": "GB",
-      "country_name": "United Kingdom"
+      "source": "BBC World",
+      "title": "Ethiopian athlete Frehiwot Gesese found killed at home",
+      "url": "https://www.bbc.co.uk/news/articles/c9ly4rkzg0d8o?at_medium=RSS&at_campaign=rss",
+      "summary": "Gesese, 20, rose to national prominence in 2024 when she won bronze in the 3,000m steeplechase at the World Athletics Under-20 Championships…",
+      "published_at": "2026-12-08T16:42:33Z",
+      "country_code": "PE",
+      "country_name": "Peru"
     },
     {
       "source": "BBC World",
       "title": "Pentagon prepares to pull troops from Europe and halt Ukraine aid if US government shuts down",
       "url": "https://www.bbc.co.uk/news/articles/cmn503dlkgezo?at_medium=RSS&at_campaign=rss",
       "summary": "The move is intended to pressure Democrats and Republicans to come to an agreement on a budget by the 11 December deadline.",
-      "published_at": "2026-12-08T08:04:14Z",
+      "published_at": "2026-12-08T12:18:11Z",
       "country_code": "US",
       "country_name": "United States"
+    },
+    {
+      "source": "BBC US & Canada",
+      "title": "Carney's Liberals flip two seats but lose one in Canada special elections",
+      "url": "https://www.bbc.co.uk/news/articles/ckz6q2wg1yg3o?at_medium=RSS&at_campaign=rss",
+      "summary": "The Liberal Party's wins include in Brantford-Brant South, Ontario, a riding held by Conservatives since 2008.",
+      "published_at": "2026-12-08T11:43:07Z",
+      "country_code": "CA",
+      "country_name": "Canada"
+    },
+    {
+      "source": "BBC World",
+      "title": "Retail giant Woolworths and Australia Post hit by suspected cyber-attacks",
+      "url": "https://www.bbc.co.uk/news/articles/ckn90q9y3geyo?at_medium=RSS&at_campaign=rss",
+      "summary": "The data of more than five million people have also been compromised in a separate cyber-attack, Australia's postal service says.",
+      "published_at": "2026-12-08T11:35:44Z",
+      "country_code": "AU",
+      "country_name": "Australia"
+    },
+    {
+      "source": "BBC World",
+      "title": "Nvidia made 'non-public' agreement with China, top lawyer tells Congress",
+      "url": "https://www.bbc.co.uk/news/articles/cqpv9xw7dg8zo?at_medium=RSS&at_campaign=rss",
+      "summary": "Nvidia's general counsel Tim Teter was questioned about the terms to which his company agreed when acquiring an Israeli firm.",
+      "published_at": "2026-12-08T10:17:17Z",
+      "country_code": "CN",
+      "country_name": "China"
+    },
+    {
+      "source": "BBC World",
+      "title": "Kenya court declares $2.5bn US health deal unconstitutional",
+      "url": "https://www.bbc.co.uk/news/articles/cmdx1p9z4n3ko?at_medium=RSS&at_campaign=rss",
+      "summary": "The court found the Kenyan government in breach of public participation and data protection rules.",
+      "published_at": "2026-12-08T09:21:13Z",
+      "country_code": "US",
+      "country_name": "United States"
+    },
+    {
+      "source": "BBC World",
+      "title": "Zimbabwe brings home remains of 12 ancestors from UK",
+      "url": "https://www.bbc.co.uk/news/articles/cv4gn0zj4zelo?at_medium=RSS&at_campaign=rss",
+      "summary": "Officials are examining historic records and consulting traditional leaders to identify the remains.",
+      "published_at": "2026-12-08T08:09:19Z",
+      "country_code": "GB",
+      "country_name": "United Kingdom"
     },
     {
       "source": "BBC Europe",
@@ -66,15 +129,6 @@
     },
     {
       "source": "BBC World",
-      "title": "Ethiopian athlete Frehiwot Gesese found dead at 20",
-      "url": "https://www.bbc.co.uk/news/articles/c9ly4rkzg0d8o?at_medium=RSS&at_campaign=rss",
-      "summary": "Gesese, 20, rose to national prominence in 2024 when she won bronze in the 3,000m steeplechase at the World Athletics Under-20 Championships…",
-      "published_at": "2026-12-08T05:00:20Z",
-      "country_code": "PE",
-      "country_name": "Peru"
-    },
-    {
-      "source": "BBC World",
       "title": "North Koreans told to use app to donate for warships",
       "url": "https://www.bbc.co.uk/news/articles/c9gkl0ekemjko?at_medium=RSS&at_campaign=rss",
       "summary": "North Korea officially ended its tax system in 1974, but the government imposes fundraising contributions, reports say.",
@@ -99,6 +153,15 @@
       "published_at": "2026-12-08T02:28:45Z",
       "country_code": "AU",
       "country_name": "Australia"
+    },
+    {
+      "source": "BBC Asia",
+      "title": "Foreign investors return to India but its economy faces fresh challenges",
+      "url": "https://www.bbc.co.uk/news/articles/cmqx5l2q3r3do?at_medium=RSS&at_campaign=rss",
+      "summary": "Despite several emerging risks to growth, India's GDP is expected to grow in the 7-7.5% range in 2027.",
+      "published_at": "2026-12-08T00:20:08Z",
+      "country_code": "IN",
+      "country_name": "India"
     },
     {
       "source": "BBC US & Canada",
@@ -173,15 +236,6 @@
       "country_name": "United States"
     },
     {
-      "source": "BBC Africa",
-      "title": "Nigeria declared free of Ebola after 42-day monitoring period",
-      "url": "https://www.bbc.co.uk/news/articles/c8e39dwndrelo?at_medium=RSS&at_campaign=rss",
-      "summary": "The only confirmed case was a 42-year-old Ugandan woman who travelled to Nigeria with her Swiss diplomat husband.",
-      "published_at": "2026-12-07T11:52:50Z",
-      "country_code": "NG",
-      "country_name": "Nigeria"
-    },
-    {
       "source": "BBC Europe",
       "title": "Germany's 'White Tiger' online predator sentenced to over nine years",
       "url": "https://www.bbc.co.uk/news/articles/cjx2rvdd3w3yo?at_medium=RSS&at_campaign=rss",
@@ -227,7 +281,7 @@
       "country_name": "United States"
     },
     {
-      "source": "BBC World",
+      "source": "BBC Asia",
       "title": "India wants to be a chip powerhouse. What's standing in its way?",
       "url": "https://www.bbc.co.uk/news/articles/c54gn3mwgx8no?at_medium=RSS&at_campaign=rss",
       "summary": "Despite a government push, catching up with Taiwan or South Korea will take time, say experts.",
@@ -315,15 +369,6 @@
       "published_at": "2026-12-05T06:05:38Z",
       "country_code": "CN",
       "country_name": "China"
-    },
-    {
-      "source": "BBC Europe",
-      "title": "Russia's claims of Burnham-Macron call 'a new low', say UK and France",
-      "url": "https://www.bbc.co.uk/news/articles/ck987p066nllo?at_medium=RSS&at_campaign=rss",
-      "summary": "The two governments condemn Moscow's claims of a leaked call between their leaders and the summoning of their ambassadors.",
-      "published_at": "2026-12-04T18:34:47Z",
-      "country_code": "GB",
-      "country_name": "United Kingdom"
     },
     {
       "source": "BBC Latin America",
@@ -560,15 +605,6 @@
       "country_name": "Palestine"
     },
     {
-      "source": "BBC Asia",
-      "title": "BBQ restaurants are a sign of new wealth in North Korea - but where is the money from?",
-      "url": "https://www.bbc.co.uk/news/articles/c64gn0lkvzq9o?at_medium=RSS&at_campaign=rss",
-      "summary": "A string of expensive new barbecue restaurants is seen as a sign of a burgeoning consumption class.",
-      "published_at": "2026-11-29T23:19:35Z",
-      "country_code": "KP",
-      "country_name": "North Korea"
-    },
-    {
       "source": "BBC Africa",
       "title": "France beat Springboks to win Nations Championship in all-time classic",
       "url": "https://www.bbc.co.uk/sport/rugby-union/articles/c6zxvkg8zxggo?at_medium=RSS&at_campaign=rss",
@@ -798,7 +834,7 @@
     {
       "country_code": "US",
       "country_name": "United States",
-      "news_count": 12
+      "news_count": 13
     },
     {
       "country_code": "IL",
@@ -808,7 +844,12 @@
     {
       "country_code": "GB",
       "country_name": "United Kingdom",
-      "news_count": 8
+      "news_count": 7
+    },
+    {
+      "country_code": "CN",
+      "country_name": "China",
+      "news_count": 6
     },
     {
       "country_code": "IR",
@@ -821,23 +862,18 @@
       "news_count": 5
     },
     {
-      "country_code": "CN",
-      "country_name": "China",
-      "news_count": 4
-    },
-    {
-      "country_code": "NG",
-      "country_name": "Nigeria",
-      "news_count": 4
-    },
-    {
       "country_code": "AU",
       "country_name": "Australia",
-      "news_count": 3
+      "news_count": 4
     },
     {
       "country_code": "ES",
       "country_name": "Spain",
+      "news_count": 3
+    },
+    {
+      "country_code": "NG",
+      "country_name": "Nigeria",
       "news_count": 3
     },
     {
@@ -861,6 +897,11 @@
       "news_count": 2
     },
     {
+      "country_code": "CA",
+      "country_name": "Canada",
+      "news_count": 2
+    },
+    {
       "country_code": "CL",
       "country_name": "Chile",
       "news_count": 2
@@ -876,13 +917,13 @@
       "news_count": 2
     },
     {
-      "country_code": "KE",
-      "country_name": "Kenya",
+      "country_code": "IN",
+      "country_name": "India",
       "news_count": 2
     },
     {
-      "country_code": "KP",
-      "country_name": "North Korea",
+      "country_code": "KE",
+      "country_name": "Kenya",
       "news_count": 2
     },
     {
@@ -896,13 +937,13 @@
       "news_count": 1
     },
     {
-      "country_code": "IN",
-      "country_name": "India",
+      "country_code": "IT",
+      "country_name": "Italy",
       "news_count": 1
     },
     {
-      "country_code": "IT",
-      "country_name": "Italy",
+      "country_code": "KP",
+      "country_name": "North Korea",
       "news_count": 1
     },
     {
