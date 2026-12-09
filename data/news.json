@@ -1,6 +1,33 @@
 {
-  "generated_at": "2026-12-08T21:06:31Z",
+  "generated_at": "2026-12-09T05:57:32Z",
   "articles": [
+    {
+      "source": "BBC US & Canada",
+      "title": "'We fear for our lives' - Cuban migrants deported by US to Africa left in limbo",
+      "url": "https://www.bbc.co.uk/news/articles/c6gm3pwewng9o?at_medium=RSS&at_campaign=rss",
+      "summary": "Migrants sent to the Central African Republic tell the BBC they have been stranded without any identity documents.",
+      "published_at": "2026-12-09T03:33:02Z",
+      "country_code": "US",
+      "country_name": "United States"
+    },
+    {
+      "source": "BBC US & Canada",
+      "title": "CIA meddled in Havana syndrome inquiry and mocked victims, US House panel finds",
+      "url": "https://www.bbc.co.uk/news/articles/cm2d92n3ny2lo?at_medium=RSS&at_campaign=rss",
+      "summary": "The CIA conspired with health officials to conceal information about the mystery illness, lawmakers say.",
+      "published_at": "2026-12-09T02:01:04Z",
+      "country_code": "US",
+      "country_name": "United States"
+    },
+    {
+      "source": "BBC Asia",
+      "title": "Thailand in diplomatic tug-of-war after detaining Myanmar rebel commander",
+      "url": "https://www.bbc.co.uk/news/articles/cwm2mpn7lg32o?at_medium=RSS&at_campaign=rss",
+      "summary": "The detained Arakan Army commander is wanted by Myanmar authorities but has refugee status from the Czech Republic.",
+      "published_at": "2026-12-08T23:14:18Z",
+      "country_code": "TH",
+      "country_name": "Thailand"
+    },
     {
       "source": "BBC World",
       "title": "Executive linked to Megaspeed charged with diverting Nvidia chips worth billions to China",
@@ -398,15 +425,6 @@
       "country_name": "Venezuela"
     },
     {
-      "source": "BBC Asia",
-      "title": "Unconscious man saved from oncoming train in last-second rescue",
-      "url": "https://www.bbc.co.uk/news/videos/cm1j6e9532g3o?at_medium=RSS&at_campaign=rss",
-      "summary": "Video footage shows the moment an unconscious motorcyclist in Vietnam was pulled from railway tracks mere seconds before a train came throug…",
-      "published_at": "2026-12-04T01:26:25Z",
-      "country_code": "VN",
-      "country_name": "Vietnam"
-    },
-    {
       "source": "BBC Middle East",
       "title": "Naval chief was killed during Saudi exercise, Syria says, as Houthis claim attack",
       "url": "https://www.bbc.co.uk/news/articles/cmwy8161dg59o?at_medium=RSS&at_campaign=rss",
@@ -441,15 +459,6 @@
       "published_at": "2026-12-03T14:52:17Z",
       "country_code": "PS",
       "country_name": "Palestine"
-    },
-    {
-      "source": "BBC Asia",
-      "title": "'Bossy CEOs' and time travel: China cracks down on microdrama tropes as industry booms",
-      "url": "https://www.bbc.co.uk/news/articles/cr5y1v37jnz0o?at_medium=RSS&at_campaign=rss",
-      "summary": "Authorities say they have already removed half a million microdramas deemed crass or formulaic.",
-      "published_at": "2026-12-03T07:15:29Z",
-      "country_code": "CN",
-      "country_name": "China"
     },
     {
       "source": "BBC Africa",
@@ -834,7 +843,7 @@
     {
       "country_code": "US",
       "country_name": "United States",
-      "news_count": 13
+      "news_count": 15
     },
     {
       "country_code": "IL",
@@ -849,7 +858,7 @@
     {
       "country_code": "CN",
       "country_name": "China",
-      "news_count": 6
+      "news_count": 5
     },
     {
       "country_code": "IR",
@@ -977,6 +986,11 @@
       "news_count": 1
     },
     {
+      "country_code": "TH",
+      "country_name": "Thailand",
+      "news_count": 1
+    },
+    {
       "country_code": "UA",
       "country_name": "Ukraine",
       "news_count": 1
@@ -984,11 +998,6 @@
     {
       "country_code": "VE",
       "country_name": "Venezuela",
-      "news_count": 1
-    },
-    {
-      "country_code": "VN",
-      "country_name": "Vietnam",
       "news_count": 1
     },
     {
