@@ -1,14 +1,149 @@
 {
-  "generated_at": "2026-12-09T19:53:29Z",
+  "generated_at": "2026-12-10T08:38:51Z",
   "articles": [
     {
+      "source": "BBC Africa",
+      "title": "Nigeria demands justice after citizen is shot dead by South African police",
+      "url": "https://www.bbc.co.uk/news/articles/c60evy415n7eo?at_medium=RSS&at_campaign=rss",
+      "summary": "Xenophobic attacks targeting foreign nationals, including Nigerians, have risen in South Africa",
+      "published_at": "2026-12-10T07:52:24Z",
+      "country_code": "ZA",
+      "country_name": "South Africa"
+    },
+    {
       "source": "BBC World",
+      "title": "Gunmen kill teacher and abduct 25 students in Nigeria school raid",
+      "url": "https://www.bbc.co.uk/news/articles/cvlyjxkx377go?at_medium=RSS&at_campaign=rss",
+      "summary": "The latest abduction adds to growing concerns over the safety of schoolchildren in Nigeria, where armed groups have repeatedly targeted scho…",
+      "published_at": "2026-12-10T07:27:46Z",
+      "country_code": "NG",
+      "country_name": "Nigeria"
+    },
+    {
+      "source": "BBC World",
+      "title": "Israeli parliament expected to approve new government with Eisenkot replacing Netanyahu as PM",
+      "url": "https://www.bbc.co.uk/news/articles/ck868dxzxpgyo?at_medium=RSS&at_campaign=rss",
+      "summary": "Gadi Eisenkot only needs a simple majority in the confidence vote on Thursday to oust Israel's longest-serving prime minister.",
+      "published_at": "2026-12-10T05:49:20Z",
+      "country_code": "IL",
+      "country_name": "Israel"
+    },
+    {
+      "source": "BBC Africa",
+      "title": "Deadly Nigeria attacks prompt fresh appeal for US help",
+      "url": "https://www.bbc.co.uk/news/articles/ck3rgyxz9e3do?at_medium=RSS&at_campaign=rss",
+      "summary": "Nigeria faces growing ethnic and religious violence, with deadly attacks and kidnappings.",
+      "published_at": "2026-12-10T05:43:53Z",
+      "country_code": "US",
+      "country_name": "United States"
+    },
+    {
+      "source": "BBC World",
+      "title": "Nvidia cuts Jensen Huang's pay to $1 and warns of potential fines after alleged China spy scandal",
+      "url": "https://www.bbc.co.uk/news/articles/cw62pd2vdv0go?at_medium=RSS&at_campaign=rss",
+      "summary": "Huang's conduct has led to several investigations into Nvidia's operations.",
+      "published_at": "2026-12-10T03:59:52Z",
+      "country_code": "CN",
+      "country_name": "China"
+    },
+    {
+      "source": "BBC World",
+      "title": "More kids on Instagram and TikTok than before Australia's social media ban, survey shows",
+      "url": "https://www.bbc.co.uk/news/articles/c64gn0jqnp09o?at_medium=RSS&at_campaign=rss",
+      "summary": "More children reported using eight out of ten platforms than they did before the ban came into effect.",
+      "published_at": "2026-12-10T03:04:24Z",
+      "country_code": "AU",
+      "country_name": "Australia"
+    },
+    {
+      "source": "BBC Africa",
+      "title": "'No more dresses from Dubai' - Goma finds glamour amid DR Congo war",
+      "url": "https://www.bbc.co.uk/news/articles/cjr4gp1046v2o?at_medium=RSS&at_campaign=rss",
+      "summary": "Bridal fashion show on wheels seeks to showcase local talent amid years of conflict in eastern Congo.",
+      "published_at": "2026-12-10T00:28:17Z",
+      "country_code": "AE",
+      "country_name": "United Arab Emirates"
+    },
+    {
+      "source": "BBC Latin America",
+      "title": "Militarised and fractured: 20 years of Mexico's drug war",
+      "url": "https://www.bbc.co.uk/news/articles/ck4gn8yd39qpo?at_medium=RSS&at_campaign=rss",
+      "summary": "Joint Operation Michoacán was meant to crush Mexico’s violent organised crime gangs - but two decades later, the killings continue.",
+      "published_at": "2026-12-10T00:27:48Z",
+      "country_code": "MX",
+      "country_name": "Mexico"
+    },
+    {
+      "source": "BBC Europe",
+      "title": "What can Germany's far-right AfD do with its new power in east?",
+      "url": "https://www.bbc.co.uk/news/articles/cm2d92w5ze3do?at_medium=RSS&at_campaign=rss",
+      "summary": "The AfD has spelt out its plans in a lengthy manifesto as well as a 100-day action plan for government.",
+      "published_at": "2026-12-10T00:26:50Z",
+      "country_code": "DE",
+      "country_name": "Germany"
+    },
+    {
+      "source": "BBC World",
+      "title": "Has Australia's under-16s social media ban worked, one year on?",
+      "url": "https://www.bbc.co.uk/news/videos/c6x201w832edo?at_medium=RSS&at_campaign=rss",
+      "summary": "One year on from the world-first of under-16s on social media, the BBC's Katy Watson looks at how effective it has been.",
+      "published_at": "2026-12-09T23:09:13Z",
+      "country_code": "AU",
+      "country_name": "Australia"
+    },
+    {
+      "source": "BBC World",
+      "title": "Can $34,000 buy you a decent job in China? This family thought so",
+      "url": "https://www.bbc.co.uk/news/articles/cwx2e13md5k8o?at_medium=RSS&at_campaign=rss",
+      "summary": "Chinese graduates have lost tens of millions of dollars to recruitment rackets, a BBC investigation finds.",
+      "published_at": "2026-12-09T23:05:22Z",
+      "country_code": "CN",
+      "country_name": "China"
+    },
+    {
+      "source": "BBC Middle East",
       "title": "Israel's Eisenkot expands coalition ahead of vote as deal agreed with ultra-Orthodox party",
       "url": "https://www.bbc.co.uk/news/articles/c54gn4yvp32jo?at_medium=RSS&at_campaign=rss",
       "summary": "The opposition leader needs a simple majority in a confidence vote currently scheduled for Thursday to succeed Prime Minister Benjamin Netan…",
-      "published_at": "2026-12-09T18:53:01Z",
+      "published_at": "2026-12-09T21:41:34Z",
       "country_code": "IL",
       "country_name": "Israel"
+    },
+    {
+      "source": "BBC World",
+      "title": "Federal Reserve hikes US interest rate and signals further rises likely in 2027",
+      "url": "https://www.bbc.co.uk/news/articles/cxlylp5lg25vo?at_medium=RSS&at_campaign=rss",
+      "summary": "It comes after Trump called higher interest rates \"very unfair\" and said lower rates would help the government pay down its debt.",
+      "published_at": "2026-12-09T21:02:37Z",
+      "country_code": "US",
+      "country_name": "United States"
+    },
+    {
+      "source": "BBC Europe",
+      "title": "Highest civilian deaths in Ukraine since 2022, UN says",
+      "url": "https://www.bbc.co.uk/news/videos/cm8943j18lw7o?at_medium=RSS&at_campaign=rss",
+      "summary": "BBC Verify looks into United Nations data which shows more civilians in Ukraine have been killed in 2026 than 2022 - the first year of Russi…",
+      "published_at": "2026-12-09T19:35:58Z",
+      "country_code": "RU",
+      "country_name": "Russia"
+    },
+    {
+      "source": "BBC World",
+      "title": "Rubio calls Ukraine's Zelensky 'ungrateful' for questioning Trump's support",
+      "url": "https://www.bbc.co.uk/news/articles/c68943jnvq82o?at_medium=RSS&at_campaign=rss",
+      "summary": "In an interview, Zelensky had accused the Trump administration of not wanting Ukraine to win the war against Russia.",
+      "published_at": "2026-12-09T19:25:51Z",
+      "country_code": "RU",
+      "country_name": "Russia"
+    },
+    {
+      "source": "BBC US & Canada",
+      "title": "Why the US central bank has raised interest rates despite Trump's call for cuts",
+      "url": "https://www.bbc.co.uk/news/videos/c64gn41vw8k9o?at_medium=RSS&at_campaign=rss",
+      "summary": "President Trump earlier this week fumed at the Fed, demanding a \"giant\" cut as he went on to claim rates are currently \"far too high\".",
+      "published_at": "2026-12-09T19:12:42Z",
+      "country_code": "US",
+      "country_name": "United States"
     },
     {
       "source": "BBC US & Canada",
@@ -56,6 +191,15 @@
       "country_name": "United Kingdom"
     },
     {
+      "source": "BBC Latin America",
+      "title": "'I'm awake', says runner injured in Colombia crash",
+      "url": "https://www.bbc.co.uk/news/articles/cqpv9p87nkrwo?at_medium=RSS&at_campaign=rss",
+      "summary": "MND runner Mike Humphreys, from East Yorkshire, wakes from a coma after being hit by a motorbike.",
+      "published_at": "2026-12-09T13:25:01Z",
+      "country_code": "CO",
+      "country_name": "Colombia"
+    },
+    {
       "source": "BBC World",
       "title": "Iran in public shutdown over flu outbreak and gas shortages",
       "url": "https://www.bbc.co.uk/news/articles/cm04w2vdw7d0o?at_medium=RSS&at_campaign=rss",
@@ -72,15 +216,6 @@
       "published_at": "2026-12-09T11:22:56Z",
       "country_code": "ZA",
       "country_name": "South Africa"
-    },
-    {
-      "source": "BBC World",
-      "title": "TikTok first company to be fined under Australia's social media ban",
-      "url": "https://www.bbc.co.uk/news/articles/c64gn0jqnp09o?at_medium=RSS&at_campaign=rss",
-      "summary": "The company is fined £184,000 after the government accuses it of breaching restrictions for under-16s.",
-      "published_at": "2026-12-09T11:01:36Z",
-      "country_code": "AU",
-      "country_name": "Australia"
     },
     {
       "source": "BBC World",
@@ -155,15 +290,6 @@
       "country_name": "United States"
     },
     {
-      "source": "BBC US & Canada",
-      "title": "CIA meddled in Havana syndrome inquiry and mocked victims, US House panel finds",
-      "url": "https://www.bbc.co.uk/news/articles/cm2d92n3ny2lo?at_medium=RSS&at_campaign=rss",
-      "summary": "The CIA conspired with health officials to conceal information about the mystery illness, lawmakers say.",
-      "published_at": "2026-12-09T02:01:04Z",
-      "country_code": "US",
-      "country_name": "United States"
-    },
-    {
       "source": "BBC Asia",
       "title": "Thailand in diplomatic tug-of-war after detaining Myanmar rebel commander",
       "url": "https://www.bbc.co.uk/news/articles/cwm2mpn7lg32o?at_medium=RSS&at_campaign=rss",
@@ -218,24 +344,6 @@
       "country_name": "United States"
     },
     {
-      "source": "BBC World",
-      "title": "Retail giant Woolworths and Australia Post hit by suspected cyber-attacks",
-      "url": "https://www.bbc.co.uk/news/articles/ckn90q9y3geyo?at_medium=RSS&at_campaign=rss",
-      "summary": "The data of more than five million people have also been compromised in a separate cyber-attack, Australia's postal service says.",
-      "published_at": "2026-12-08T11:35:44Z",
-      "country_code": "AU",
-      "country_name": "Australia"
-    },
-    {
-      "source": "BBC World",
-      "title": "Kenya court declares $2.5bn US health deal unconstitutional",
-      "url": "https://www.bbc.co.uk/news/articles/cmdx1p9z4n3ko?at_medium=RSS&at_campaign=rss",
-      "summary": "The court found the Kenyan government in breach of public participation and data protection rules.",
-      "published_at": "2026-12-08T09:21:13Z",
-      "country_code": "US",
-      "country_name": "United States"
-    },
-    {
       "source": "BBC Africa",
       "title": "Speed merchant Mbaye only getting started at Villa",
       "url": "https://www.bbc.co.uk/sport/football/articles/c68x0711jdylo?at_medium=RSS&at_campaign=rss",
@@ -243,15 +351,6 @@
       "published_at": "2026-12-08T08:22:28Z",
       "country_code": "FR",
       "country_name": "France"
-    },
-    {
-      "source": "BBC World",
-      "title": "Zimbabwe brings home remains of 12 ancestors from UK",
-      "url": "https://www.bbc.co.uk/news/articles/cv4gn0zj4zelo?at_medium=RSS&at_campaign=rss",
-      "summary": "Officials are examining historic records and consulting traditional leaders to identify the remains.",
-      "published_at": "2026-12-08T08:09:19Z",
-      "country_code": "GB",
-      "country_name": "United Kingdom"
     },
     {
       "source": "BBC Europe",
@@ -308,7 +407,7 @@
       "country_name": "Nigeria"
     },
     {
-      "source": "BBC World",
+      "source": "BBC Asia",
       "title": "Indigenous deaths in custody jump to record level in Australia",
       "url": "https://www.bbc.co.uk/news/articles/c8n503dw9lxlo?at_medium=RSS&at_campaign=rss",
       "summary": "Overall deaths in custody jumped by 30 per cent to 147, the highest number since records began in 1979-80.",
@@ -344,22 +443,13 @@
       "country_name": "Belgium"
     },
     {
-      "source": "BBC World",
+      "source": "BBC Europe",
       "title": "Belgian murderer swaps clothes with daughter to escape prison",
       "url": "https://www.bbc.co.uk/news/articles/cw23j99l87y8o?at_medium=RSS&at_campaign=rss",
       "summary": "Jessica Lancini was serving 30 years in prison near Brussels for the murder of her ex-husband in 2019.",
       "published_at": "2026-12-07T17:08:23Z",
       "country_code": "BE",
       "country_name": "Belgium"
-    },
-    {
-      "source": "BBC Europe",
-      "title": "Zelensky comes to UK with 'stark warning' on Russia",
-      "url": "https://www.bbc.co.uk/news/videos/ckvg201xz731o?at_medium=RSS&at_campaign=rss",
-      "summary": "It comes as Andy Burnham announces a new package of long-range missiles for Ukraine.",
-      "published_at": "2026-12-07T14:46:39Z",
-      "country_code": "GB",
-      "country_name": "United Kingdom"
     },
     {
       "source": "BBC Middle East",
@@ -387,15 +477,6 @@
       "published_at": "2026-12-07T11:51:28Z",
       "country_code": "AU",
       "country_name": "Australia"
-    },
-    {
-      "source": "BBC Europe",
-      "title": "Zelensky warns UK that Russia 'hates you'",
-      "url": "https://www.bbc.co.uk/news/articles/crwy4j7yvw4do?at_medium=RSS&at_campaign=rss",
-      "summary": "During a visit to the UK Ukraine's president says Russia will increase its hybrid attacks and target the financial markets.",
-      "published_at": "2026-12-07T11:38:45Z",
-      "country_code": "GB",
-      "country_name": "United Kingdom"
     },
     {
       "source": "BBC Asia",
@@ -470,15 +551,6 @@
       "country_name": "Palestine"
     },
     {
-      "source": "BBC Asia",
-      "title": "Highway tunnel fire in China kills 26, state media reports",
-      "url": "https://www.bbc.co.uk/news/articles/cmg46g5657e6o?at_medium=RSS&at_campaign=rss",
-      "summary": "A lorry caught fire inside a highway tunnel in a southern province of China, according to state media.",
-      "published_at": "2026-12-05T06:05:38Z",
-      "country_code": "CN",
-      "country_name": "China"
-    },
-    {
       "source": "BBC Latin America",
       "title": "Mayor of Mexico resort town among officials arrested in corruption probe",
       "url": "https://www.bbc.co.uk/news/articles/cm0jxvyw99ygo?at_medium=RSS&at_campaign=rss",
@@ -515,15 +587,6 @@
       "country_name": "Spain"
     },
     {
-      "source": "BBC Middle East",
-      "title": "Boy drowns and thousands displaced in Gaza as heavy rain causes more flooding",
-      "url": "https://www.bbc.co.uk/news/articles/ckx28y0zd5ero?at_medium=RSS&at_campaign=rss",
-      "summary": "The boy's family say he drowned in an agricultural pond, as heavy rains and strong winds lash Gaza for the second time in a month.",
-      "published_at": "2026-12-03T14:52:17Z",
-      "country_code": "PS",
-      "country_name": "Palestine"
-    },
-    {
       "source": "BBC Africa",
       "title": "Hakimi and Temwa Chawinga named African players of the year",
       "url": "https://www.bbc.co.uk/sport/football/articles/cmzx9gk5991ko?at_medium=RSS&at_campaign=rss",
@@ -531,33 +594,6 @@
       "published_at": "2026-12-02T21:26:40Z",
       "country_code": "NG",
       "country_name": "Nigeria"
-    },
-    {
-      "source": "BBC Latin America",
-      "title": "Paraguay's ex-first lady charged with money laundering after Ueno bank collapse",
-      "url": "https://www.bbc.co.uk/news/articles/c62058qv7nx9o?at_medium=RSS&at_campaign=rss",
-      "summary": "Leticia Ocampos, wife of jailed former President Santiago Peña, denies being a co-perpetrator in the collapse which triggered a financial cr…",
-      "published_at": "2026-12-02T17:17:36Z",
-      "country_code": "CL",
-      "country_name": "Chile"
-    },
-    {
-      "source": "BBC Latin America",
-      "title": "Chile judge frees French athletes held after posing at off-bounds geoglyph",
-      "url": "https://www.bbc.co.uk/news/articles/cqkg7dpwe4dgo?at_medium=RSS&at_campaign=rss",
-      "summary": "Police had accused the long-distance runners of trespassing at the archaeological area in the Atacama desert.",
-      "published_at": "2026-12-02T16:57:18Z",
-      "country_code": "CL",
-      "country_name": "Chile"
-    },
-    {
-      "source": "BBC Middle East",
-      "title": "EU force boards suspected Russian 'shadow fleet' ship in Arabian Sea",
-      "url": "https://www.bbc.co.uk/news/articles/ckvg2j1ze5xzo?at_medium=RSS&at_campaign=rss",
-      "summary": "Analysis of shipping data by BBC Verify shows the tanker also has longstanding links with Iran.",
-      "published_at": "2026-12-02T13:50:57Z",
-      "country_code": "IR",
-      "country_name": "Iran"
     },
     {
       "source": "BBC Africa",
@@ -588,15 +624,6 @@
     },
     {
       "source": "BBC Middle East",
-      "title": "Israeli extremists set fire to West Bank churches as US envoy condemns 'disgusting acts'",
-      "url": "https://www.bbc.co.uk/news/articles/cmn907005893o?at_medium=RSS&at_campaign=rss",
-      "summary": "Two churches are damaged, one heavily, with attackers leaving graffiti saying \"holy war\".",
-      "published_at": "2026-12-01T13:46:27Z",
-      "country_code": "US",
-      "country_name": "United States"
-    },
-    {
-      "source": "BBC Middle East",
       "title": "The retired Israeli generals protecting Palestinians from West Bank settler attacks",
       "url": "https://www.bbc.co.uk/news/articles/cv5y1pzre737o?at_medium=RSS&at_campaign=rss",
       "summary": "They are trying to prevent attacks on Palestinians harvesting olives after a surge in settler violence this year.",
@@ -606,30 +633,12 @@
     },
     {
       "source": "BBC Europe",
-      "title": "Estonia's border shutdown with Russia poses dilemma for families",
-      "url": "https://www.bbc.co.uk/news/articles/ck0531v1551yo?at_medium=RSS&at_campaign=rss",
-      "summary": "Estonia has shut its road and pedestrian border crossings with Russia for at least six months over national security concerns.",
-      "published_at": "2026-11-30T22:03:24Z",
-      "country_code": "RU",
-      "country_name": "Russia"
-    },
-    {
-      "source": "BBC Europe",
       "title": "What Spain's election means for Europe",
       "url": "https://www.bbc.co.uk/news/articles/c9kgmz28x484o?at_medium=RSS&at_campaign=rss",
       "summary": "Spain's is one of a series of elections that could reshape the continent if voters elsewhere follow its lead and embrace parties of the righ…",
       "published_at": "2026-11-30T19:23:04Z",
       "country_code": "ES",
       "country_name": "Spain"
-    },
-    {
-      "source": "BBC Africa",
-      "title": "France beat Springboks to win Nations Championship in all-time classic",
-      "url": "https://www.bbc.co.uk/sport/rugby-union/articles/c6zxvkg8zxggo?at_medium=RSS&at_campaign=rss",
-      "summary": "France beat South Africa in an all-time classic to claim the inaugural Nations Championship title at Twickenham.",
-      "published_at": "2026-11-29T19:20:51Z",
-      "country_code": "FR",
-      "country_name": "France"
     },
     {
       "source": "BBC Africa",
@@ -801,9 +810,9 @@
       "news_count": 12
     },
     {
-      "country_code": "GB",
-      "country_name": "United Kingdom",
-      "news_count": 7
+      "country_code": "IL",
+      "country_name": "Israel",
+      "news_count": 6
     },
     {
       "country_code": "AU",
@@ -811,43 +820,43 @@
       "news_count": 5
     },
     {
-      "country_code": "IL",
-      "country_name": "Israel",
-      "news_count": 5
-    },
-    {
-      "country_code": "IR",
-      "country_name": "Iran",
-      "news_count": 5
-    },
-    {
       "country_code": "CN",
       "country_name": "China",
-      "news_count": 4
-    },
-    {
-      "country_code": "PS",
-      "country_name": "Palestine",
-      "news_count": 4
+      "news_count": 5
     },
     {
       "country_code": "DE",
       "country_name": "Germany",
-      "news_count": 3
+      "news_count": 4
     },
     {
-      "country_code": "FR",
-      "country_name": "France",
-      "news_count": 3
+      "country_code": "GB",
+      "country_name": "United Kingdom",
+      "news_count": 4
+    },
+    {
+      "country_code": "IR",
+      "country_name": "Iran",
+      "news_count": 4
     },
     {
       "country_code": "NG",
       "country_name": "Nigeria",
-      "news_count": 3
+      "news_count": 4
     },
     {
       "country_code": "PE",
       "country_name": "Peru",
+      "news_count": 3
+    },
+    {
+      "country_code": "PS",
+      "country_name": "Palestine",
+      "news_count": 3
+    },
+    {
+      "country_code": "RU",
+      "country_name": "Russia",
       "news_count": 3
     },
     {
@@ -861,13 +870,13 @@
       "news_count": 2
     },
     {
-      "country_code": "CL",
-      "country_name": "Chile",
+      "country_code": "ES",
+      "country_name": "Spain",
       "news_count": 2
     },
     {
-      "country_code": "ES",
-      "country_name": "Spain",
+      "country_code": "FR",
+      "country_name": "France",
       "news_count": 2
     },
     {
@@ -876,8 +885,8 @@
       "news_count": 2
     },
     {
-      "country_code": "RU",
-      "country_name": "Russia",
+      "country_code": "MX",
+      "country_name": "Mexico",
       "news_count": 2
     },
     {
@@ -901,8 +910,23 @@
       "news_count": 2
     },
     {
+      "country_code": "ZA",
+      "country_name": "South Africa",
+      "news_count": 2
+    },
+    {
+      "country_code": "AE",
+      "country_name": "United Arab Emirates",
+      "news_count": 1
+    },
+    {
       "country_code": "CA",
       "country_name": "Canada",
+      "news_count": 1
+    },
+    {
+      "country_code": "CO",
+      "country_name": "Colombia",
       "news_count": 1
     },
     {
@@ -941,11 +965,6 @@
       "news_count": 1
     },
     {
-      "country_code": "MX",
-      "country_name": "Mexico",
-      "news_count": 1
-    },
-    {
       "country_code": "MY",
       "country_name": "Malaysia",
       "news_count": 1
@@ -958,11 +977,6 @@
     {
       "country_code": "VE",
       "country_name": "Venezuela",
-      "news_count": 1
-    },
-    {
-      "country_code": "ZA",
-      "country_name": "South Africa",
       "news_count": 1
     }
   ]
