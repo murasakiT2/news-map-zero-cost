@@ -1,30 +1,57 @@
 {
-  "generated_at": "2026-12-18T14:14:32Z",
+  "generated_at": "2026-12-18T19:06:28Z",
   "articles": [
     {
       "source": "BBC World",
-      "title": "Ukraine strikes Russian bridge to Crimea, Moscow-installed official says",
+      "title": "Ukraine strikes Russian bridge to Crimea, Russia says",
       "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
-      "summary": "Train services were temporarily suspended following the strikes but the extent of the damage is unclear.",
-      "published_at": "2026-12-18T14:08:20Z",
+      "summary": "Train services were temporarily suspended, Russia's transport ministry said, but the extent of the damage is unclear.",
+      "published_at": "2026-12-18T18:22:59Z",
       "country_code": "RU",
       "country_name": "Russia"
     },
     {
       "source": "BBC World",
-      "title": "German states back commission to assess possible AfD ban",
+      "title": "Black man stopped by police nearly a dozen times wins landmark Canada court case",
+      "url": "https://www.bbc.co.uk/news/articles/c64gnge034p7o?at_medium=RSS&at_campaign=rss",
+      "summary": "Canada's Supreme Court threw out part of Quebec's highway safety law that allowed random traffic stops, saying it had opened the door to rac…",
+      "published_at": "2026-12-18T18:08:12Z",
+      "country_code": "CA",
+      "country_name": "Canada"
+    },
+    {
+      "source": "BBC World",
+      "title": "German states back commission to assess possible ban on far-right AfD",
       "url": "https://www.bbc.co.uk/news/articles/cm7022219kl4o?at_medium=RSS&at_campaign=rss",
       "summary": "Twelve of Germany's 16 states have backed the move to examine whether a ban on the AfD would be possible under the constitution.",
-      "published_at": "2026-12-18T14:01:45Z",
+      "published_at": "2026-12-18T15:51:58Z",
       "country_code": "DE",
       "country_name": "Germany"
     },
     {
+      "source": "BBC Africa",
+      "title": "Superb England take charge of first Test in SA",
+      "url": "https://www.bbc.co.uk/sport/cricket/articles/cj75225vg269o?at_medium=RSS&at_campaign=rss",
+      "summary": "England’s new era is given lift-off by a sensational bowling display that hands the tourists complete control of the first Test against Sout…",
+      "published_at": "2026-12-18T15:48:04Z",
+      "country_code": "GB",
+      "country_name": "United Kingdom"
+    },
+    {
       "source": "BBC World",
-      "title": "Luigi Mangione faces up to life in prison at Friday sentencing",
-      "url": "https://www.bbc.co.uk/news/articles/cm3eglnlvn8po?at_medium=RSS&at_campaign=rss",
-      "summary": "The sentencing will close one chapter of a legal saga that has dominated US headlines for two years.",
-      "published_at": "2026-12-18T13:07:59Z",
+      "title": "US man who faced nine execution dates told by judge he can walk free from court",
+      "url": "https://www.bbc.co.uk/news/articles/cmkgvvgqwwwno?at_medium=RSS&at_campaign=rss",
+      "summary": "Richard Glossip was convicted of murder in 1997 and his battle to prove his innocence had received celebrity backing.",
+      "published_at": "2026-12-18T14:43:54Z",
+      "country_code": "US",
+      "country_name": "United States"
+    },
+    {
+      "source": "BBC World",
+      "title": "US fans enjoy 'Dunesday' as blockbuster films released on same day",
+      "url": "https://www.bbc.co.uk/news/videos/cqzjrjyk3ze9o?at_medium=RSS&at_campaign=rss",
+      "summary": "The box office showdown pits Avengers: Doomsday against Dune: Part Three, in a clash reminiscent of 2023's 'Barbenheimer'.",
+      "published_at": "2026-12-18T14:21:37Z",
       "country_code": "US",
       "country_name": "United States"
     },
@@ -110,7 +137,7 @@
       "country_name": "United States"
     },
     {
-      "source": "BBC World",
+      "source": "BBC Europe",
       "title": "Police sent to HQ of Spain's far-right Vox party in EU fraud inquiry",
       "url": "https://www.bbc.co.uk/news/articles/c6kgvvkj4q8vo?at_medium=RSS&at_campaign=rss",
       "summary": "It comes as Vox continues talks on forming a potential coalition government as a junior partner.",
@@ -315,24 +342,6 @@
       "published_at": "2026-12-17T00:30:57Z",
       "country_code": "RU",
       "country_name": "Russia"
-    },
-    {
-      "source": "BBC Europe",
-      "title": "Latvian security guard jailed for spying for Russia",
-      "url": "https://www.bbc.co.uk/news/articles/cmg46747990qo?at_medium=RSS&at_campaign=rss",
-      "summary": "Igors Andrejevs is jailed for eight years for gathering information on Ukraine supporters and border defences.",
-      "published_at": "2026-12-16T22:15:30Z",
-      "country_code": "RU",
-      "country_name": "Russia"
-    },
-    {
-      "source": "BBC World",
-      "title": "'They give us joy' - Millions of migrating monarch butterflies arrive in Mexico",
-      "url": "https://www.bbc.co.uk/news/videos/cqy8004g4xd8o?at_medium=RSS&at_campaign=rss",
-      "summary": "The butterflies began their trip in Canada between late August and September to make the two-month journey ahead of winter.",
-      "published_at": "2026-12-16T21:19:43Z",
-      "country_code": "US",
-      "country_name": "United States"
     },
     {
       "source": "BBC Europe",
@@ -842,14 +851,14 @@
       "news_count": 9
     },
     {
-      "country_code": "RU",
-      "country_name": "Russia",
-      "news_count": 8
-    },
-    {
       "country_code": "GB",
       "country_name": "United Kingdom",
-      "news_count": 6
+      "news_count": 7
+    },
+    {
+      "country_code": "RU",
+      "country_name": "Russia",
+      "news_count": 7
     },
     {
       "country_code": "IN",
@@ -910,6 +919,11 @@
       "country_code": "SY",
       "country_name": "Syria",
       "news_count": 2
+    },
+    {
+      "country_code": "CA",
+      "country_name": "Canada",
+      "news_count": 1
     },
     {
       "country_code": "CO",
