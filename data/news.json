@@ -1,6 +1,24 @@
 {
-  "generated_at": "2026-12-19T17:44:37Z",
+  "generated_at": "2026-12-19T20:41:09Z",
   "articles": [
+    {
+      "source": "BBC World",
+      "title": "Top Democrat 'outraged' by US plan to ship $6bn in arms to Israel",
+      "url": "https://www.bbc.co.uk/news/articles/cqy7r713k6m4o?at_medium=RSS&at_campaign=rss",
+      "summary": "The US Department of State says it will sell $7.8bn (£6.1bn) in weapons to four allies.",
+      "published_at": "2026-12-19T19:12:38Z",
+      "country_code": "US",
+      "country_name": "United States"
+    },
+    {
+      "source": "BBC World",
+      "title": "Anglo American copper mine in Chile ordered to suspend operations after spill",
+      "url": "https://www.bbc.co.uk/news/articles/cm8686eyen6vo?at_medium=RSS&at_campaign=rss",
+      "summary": "Chile's environmental watchdog has ordered the mine, east of the capital, to halt work for 10 days.",
+      "published_at": "2026-12-19T19:07:20Z",
+      "country_code": "CL",
+      "country_name": "Chile"
+    },
     {
       "source": "BBC World",
       "title": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
@@ -74,7 +92,7 @@
       "country_name": "Russia"
     },
     {
-      "source": "BBC World",
+      "source": "BBC Asia",
       "title": "Japan approves major defence spending boost in response to 'strong sense of crisis'",
       "url": "https://www.bbc.co.uk/news/articles/c804w4evprzko?at_medium=RSS&at_campaign=rss",
       "summary": "The plan said China was Japan's \"greatest strategic challenge\", prompting Beijing to accuse Tokyo of threatening regional peace.",
@@ -110,7 +128,7 @@
       "country_name": "United States"
     },
     {
-      "source": "BBC World",
+      "source": "BBC Latin America",
       "title": "Chile firefighters and forestry workers get long jail terms for starting deadly blazes",
       "url": "https://www.bbc.co.uk/news/articles/cw7v2vep53yvo?at_medium=RSS&at_campaign=rss",
       "summary": "Seven defendants are each jailed to between 20 and 38 years for starting fires that killed 138 people in 2024.",
@@ -362,15 +380,6 @@
       "country_name": "Syria"
     },
     {
-      "source": "BBC US & Canada",
-      "title": "The key questions US Commerce Secretary Lutnick could face over Nvidia scandal",
-      "url": "https://www.bbc.co.uk/news/articles/cm742kd8j9qyo?at_medium=RSS&at_campaign=rss",
-      "summary": "Senators are expected to press Lutnick, a close Trump ally, on when his department first became aware that Nvidia's advanced chips were reac…",
-      "published_at": "2026-12-17T02:23:09Z",
-      "country_code": "US",
-      "country_name": "United States"
-    },
-    {
       "source": "BBC Asia",
       "title": "Former Bachelor Australia star pleads guilty to strangling wife",
       "url": "https://www.bbc.co.uk/news/articles/cmx288nrnrr2o?at_medium=RSS&at_campaign=rss",
@@ -468,15 +477,6 @@
       "published_at": "2026-12-15T17:42:03Z",
       "country_code": "RU",
       "country_name": "Russia"
-    },
-    {
-      "source": "BBC Middle East",
-      "title": "Israel and EU's top diplomats promise to repair strained relations",
-      "url": "https://www.bbc.co.uk/news/articles/c3x29wgd4rewo?at_medium=RSS&at_campaign=rss",
-      "summary": "The mood was positive as the EU foreign policy chief and Israeli foreign minister discussed the Gaza war and settler violence in the West Ba…",
-      "published_at": "2026-12-15T14:46:47Z",
-      "country_code": "IL",
-      "country_name": "Israel"
     },
     {
       "source": "BBC Latin America",
@@ -860,14 +860,14 @@
       "news_count": 8
     },
     {
-      "country_code": "IL",
-      "country_name": "Israel",
-      "news_count": 8
-    },
-    {
       "country_code": "RU",
       "country_name": "Russia",
       "news_count": 8
+    },
+    {
+      "country_code": "IL",
+      "country_name": "Israel",
+      "news_count": 7
     },
     {
       "country_code": "IN",
@@ -910,6 +910,11 @@
       "news_count": 3
     },
     {
+      "country_code": "CL",
+      "country_name": "Chile",
+      "news_count": 2
+    },
+    {
       "country_code": "DE",
       "country_name": "Germany",
       "news_count": 2
@@ -947,11 +952,6 @@
     {
       "country_code": "CA",
       "country_name": "Canada",
-      "news_count": 1
-    },
-    {
-      "country_code": "CL",
-      "country_name": "Chile",
       "news_count": 1
     },
     {
