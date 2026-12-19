@@ -1,6 +1,24 @@
 {
-  "generated_at": "2026-12-18T22:56:20Z",
+  "generated_at": "2026-12-19T01:48:31Z",
   "articles": [
+    {
+      "source": "BBC World",
+      "title": "'I feel like a beggar' - the financial burden cancer patients face in Kenya",
+      "url": "https://www.bbc.co.uk/news/articles/cme36n37y96yo?at_medium=RSS&at_campaign=rss",
+      "summary": "A deal to provide cheaper drugs will help some patients, but experts say this does not go far enough.",
+      "published_at": "2026-12-19T00:28:59Z",
+      "country_code": "KE",
+      "country_name": "Kenya"
+    },
+    {
+      "source": "BBC World",
+      "title": "US soldier found guilty of wire fraud in $400,000 bet on Maduro's ouster",
+      "url": "https://www.bbc.co.uk/news/articles/cwkgrrjdgek1o?at_medium=RSS&at_campaign=rss",
+      "summary": "Gannon Ken Van Dyke was acquitted on four other charges, including using confidential information unlawfully to bet on the Venezuelan leader…",
+      "published_at": "2026-12-19T00:12:39Z",
+      "country_code": "US",
+      "country_name": "United States"
+    },
     {
       "source": "BBC World",
       "title": "Ukraine strikes Russian bridge to Crimea, Russia says",
@@ -110,7 +128,7 @@
       "country_name": "Palestine"
     },
     {
-      "source": "BBC World",
+      "source": "BBC Europe",
       "title": "Tragedy of a social media moderator in Spain and her family's fight for justice",
       "url": "https://www.bbc.co.uk/news/articles/cjdx13drg319o?at_medium=RSS&at_campaign=rss",
       "summary": "Inés Mendoza's family said she died because of trauma she suffered due to her work as a moderator.",
@@ -119,7 +137,7 @@
       "country_name": "Spain"
     },
     {
-      "source": "BBC World",
+      "source": "BBC Africa",
       "title": "'His death is still in my mind' - survivors recount horror of Nigeria communal attacks",
       "url": "https://www.bbc.co.uk/news/articles/c65y1nn50jdgo?at_medium=RSS&at_campaign=rss",
       "summary": "Recent attacks have added to a longstanding conflict involving land, grazing rights, farming and cattle rustling.",
@@ -414,15 +432,6 @@
       "published_at": "2026-12-16T00:23:55Z",
       "country_code": "US",
       "country_name": "United States"
-    },
-    {
-      "source": "BBC Asia",
-      "title": "Watch: Trying out South Korea's free official AI chatbot",
-      "url": "https://www.bbc.co.uk/news/videos/cwe9klvvydxyo?at_medium=RSS&at_campaign=rss",
-      "summary": "Seoul correspondent Jake Kwon gives the government-backed \"AI for All\" service a go.",
-      "published_at": "2026-12-15T23:08:57Z",
-      "country_code": "KR",
-      "country_name": "South Korea"
     },
     {
       "source": "BBC Europe",
@@ -816,7 +825,7 @@
     {
       "country_code": "US",
       "country_name": "United States",
-      "news_count": 19
+      "news_count": 20
     },
     {
       "country_code": "GB",
@@ -879,6 +888,11 @@
       "news_count": 2
     },
     {
+      "country_code": "KE",
+      "country_name": "Kenya",
+      "news_count": 2
+    },
+    {
       "country_code": "PE",
       "country_name": "Peru",
       "news_count": 2
@@ -921,16 +935,6 @@
     {
       "country_code": "JP",
       "country_name": "Japan",
-      "news_count": 1
-    },
-    {
-      "country_code": "KE",
-      "country_name": "Kenya",
-      "news_count": 1
-    },
-    {
-      "country_code": "KR",
-      "country_name": "South Korea",
       "news_count": 1
     },
     {
