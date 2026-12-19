@@ -1,6 +1,33 @@
 {
-  "generated_at": "2026-12-19T07:10:48Z",
+  "generated_at": "2026-12-19T13:26:01Z",
   "articles": [
+    {
+      "source": "BBC World",
+      "title": "Dune apologises for costume designer's comments after China premiere cancelled",
+      "url": "https://www.bbc.co.uk/news/articles/c6y80857zv9no?at_medium=RSS&at_campaign=rss",
+      "summary": "Cinemas in several Chinese cities have also pulled advance screenings.",
+      "published_at": "2026-12-19T12:37:58Z",
+      "country_code": "CN",
+      "country_name": "China"
+    },
+    {
+      "source": "BBC Europe",
+      "title": "German states back commission to assess possible ban on far-right AfD",
+      "url": "https://www.bbc.co.uk/news/articles/cm7022219kl4o?at_medium=RSS&at_campaign=rss",
+      "summary": "Twelve of Germany's 16 states have backed the move to examine whether a ban on the AfD would be possible under the constitution.",
+      "published_at": "2026-12-19T10:16:49Z",
+      "country_code": "DE",
+      "country_name": "Germany"
+    },
+    {
+      "source": "BBC World",
+      "title": "US says thousands of Somali refugees could be deported",
+      "url": "https://www.bbc.co.uk/news/articles/c60qjqldx1kxo?at_medium=RSS&at_campaign=rss",
+      "summary": "The State Department claims Somali refugees present a \"persistent terrorist threat\" to the US.",
+      "published_at": "2026-12-19T07:27:23Z",
+      "country_code": "US",
+      "country_name": "United States"
+    },
     {
       "source": "BBC World",
       "title": "Ukraine strikes Russian bridge to Crimea, Russia says",
@@ -20,6 +47,15 @@
       "country_name": "Japan"
     },
     {
+      "source": "BBC Asia",
+      "title": "I make unsettling, spiky outfits out of the tools I used as a child labourer",
+      "url": "https://www.bbc.co.uk/news/articles/credq33yx69vo?at_medium=RSS&at_campaign=rss",
+      "summary": "Abbas Mandegar showed his work at Paris Fashion Week this year, after escaping poverty as a child.",
+      "published_at": "2026-12-19T01:13:58Z",
+      "country_code": "FR",
+      "country_name": "France"
+    },
+    {
       "source": "BBC World",
       "title": "'I feel like a beggar' - the financial burden cancer patients face in Kenya",
       "url": "https://www.bbc.co.uk/news/articles/cme36n37y96yo?at_medium=RSS&at_campaign=rss",
@@ -30,7 +66,7 @@
     },
     {
       "source": "BBC World",
-      "title": "US soldier found guilty of wire fraud in $400,000 bet on Maduro's ouster",
+      "title": "US soldier found guilty of wire fraud in $400,000 bet on Maduro's removal",
       "url": "https://www.bbc.co.uk/news/articles/cwkgrrjdgek1o?at_medium=RSS&at_campaign=rss",
       "summary": "Gannon Ken Van Dyke was acquitted on four other charges, including using confidential information unlawfully to bet on the Venezuelan leader…",
       "published_at": "2026-12-19T00:12:39Z",
@@ -63,24 +99,6 @@
       "published_at": "2026-12-18T19:09:26Z",
       "country_code": "CA",
       "country_name": "Canada"
-    },
-    {
-      "source": "BBC World",
-      "title": "German states back commission to assess possible ban on far-right AfD",
-      "url": "https://www.bbc.co.uk/news/articles/cm7022219kl4o?at_medium=RSS&at_campaign=rss",
-      "summary": "Twelve of Germany's 16 states have backed the move to examine whether a ban on the AfD would be possible under the constitution.",
-      "published_at": "2026-12-18T15:51:58Z",
-      "country_code": "DE",
-      "country_name": "Germany"
-    },
-    {
-      "source": "BBC Africa",
-      "title": "Superb England take charge of first Test in SA",
-      "url": "https://www.bbc.co.uk/sport/cricket/articles/cj75225vg269o?at_medium=RSS&at_campaign=rss",
-      "summary": "England’s new era is given lift-off by a sensational bowling display that hands the tourists complete control of the first Test against Sout…",
-      "published_at": "2026-12-18T15:48:04Z",
-      "country_code": "GB",
-      "country_name": "United Kingdom"
     },
     {
       "source": "BBC US & Canada",
@@ -216,15 +234,6 @@
       "published_at": "2026-12-17T17:48:48Z",
       "country_code": "US",
       "country_name": "United States"
-    },
-    {
-      "source": "BBC Africa",
-      "title": "Nigeria hit by two nationwide blackouts in as many days after power grid collapses",
-      "url": "https://www.bbc.co.uk/news/articles/cqx2eegnde7zo?at_medium=RSS&at_campaign=rss",
-      "summary": "Two collapses in as many days expose long-standing challenges in the country's electricity sector.",
-      "published_at": "2026-12-17T17:46:04Z",
-      "country_code": "NG",
-      "country_name": "Nigeria"
     },
     {
       "source": "BBC Asia",
@@ -387,15 +396,6 @@
       "published_at": "2026-12-16T14:21:56Z",
       "country_code": "FR",
       "country_name": "France"
-    },
-    {
-      "source": "BBC Asia",
-      "title": "'Agonising wait' for families of miners trapped in India's West Bengal",
-      "url": "https://www.bbc.co.uk/news/videos/ck7v2pg5jyq3o?at_medium=RSS&at_campaign=rss",
-      "summary": "The BBC's South Asia correspondent Azadeh Moshiri reports from the scene as rescuers try to reach the remaining trapped miners.",
-      "published_at": "2026-12-16T11:44:47Z",
-      "country_code": "IN",
-      "country_name": "India"
     },
     {
       "source": "BBC Europe",
@@ -825,17 +825,17 @@
     {
       "country_code": "US",
       "country_name": "United States",
-      "news_count": 20
-    },
-    {
-      "country_code": "GB",
-      "country_name": "United Kingdom",
-      "news_count": 8
+      "news_count": 21
     },
     {
       "country_code": "IL",
       "country_name": "Israel",
       "news_count": 8
+    },
+    {
+      "country_code": "GB",
+      "country_name": "United Kingdom",
+      "news_count": 7
     },
     {
       "country_code": "RU",
@@ -845,17 +845,22 @@
     {
       "country_code": "IN",
       "country_name": "India",
-      "news_count": 5
+      "news_count": 4
     },
     {
       "country_code": "NG",
       "country_name": "Nigeria",
-      "news_count": 5
+      "news_count": 4
     },
     {
       "country_code": "PS",
       "country_name": "Palestine",
       "news_count": 4
+    },
+    {
+      "country_code": "CN",
+      "country_name": "China",
+      "news_count": 3
     },
     {
       "country_code": "ES",
@@ -878,13 +883,13 @@
       "news_count": 2
     },
     {
-      "country_code": "CN",
-      "country_name": "China",
+      "country_code": "DE",
+      "country_name": "Germany",
       "news_count": 2
     },
     {
-      "country_code": "DE",
-      "country_name": "Germany",
+      "country_code": "FR",
+      "country_name": "France",
       "news_count": 2
     },
     {
@@ -925,11 +930,6 @@
     {
       "country_code": "EG",
       "country_name": "Egypt",
-      "news_count": 1
-    },
-    {
-      "country_code": "FR",
-      "country_name": "France",
       "news_count": 1
     },
     {
