@@ -1,9 +1,45 @@
 {
-  "generated_at": "2026-12-19T13:26:01Z",
+  "generated_at": "2026-12-19T17:44:37Z",
   "articles": [
     {
       "source": "BBC World",
-      "title": "Dune apologises for costume designer's comments after China premiere cancelled",
+      "title": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
+      "url": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss",
+      "summary": "Concern has been growing across Europe over Russian moves against countries backing Ukraine.",
+      "published_at": "2026-12-19T17:22:40Z",
+      "country_code": "RU",
+      "country_name": "Russia"
+    },
+    {
+      "source": "BBC World",
+      "title": "Ukraine says it has identified suspect in Kyiv car bomb that killed senior general",
+      "url": "https://www.bbc.co.uk/news/articles/cm62p2r1109wo?at_medium=RSS&at_campaign=rss",
+      "summary": "Ukrainian officials have not released the name of the man they want to charge in absentia with terrorism offences.",
+      "published_at": "2026-12-19T15:59:59Z",
+      "country_code": "UA",
+      "country_name": "Ukraine"
+    },
+    {
+      "source": "BBC Africa",
+      "title": "Emotional Root leads England before Ackerman ton",
+      "url": "https://www.bbc.co.uk/sport/cricket/articles/cvy0e07rdr96o?at_medium=RSS&at_campaign=rss",
+      "summary": "Joe Root’s emotional century pushes his England team closer to a significant win in the first Test against South Africa, despite a scintilla…",
+      "published_at": "2026-12-19T15:53:14Z",
+      "country_code": "GB",
+      "country_name": "United Kingdom"
+    },
+    {
+      "source": "BBC World",
+      "title": "Sydney to host William's environmental Earthshot Prize in 2027",
+      "url": "https://www.bbc.co.uk/news/articles/c9m2j2kre53po?at_medium=RSS&at_campaign=rss",
+      "summary": "The Prince of Wales says the region \"is on the frontline of so many of the challenges our planet faces\".",
+      "published_at": "2026-12-19T13:01:23Z",
+      "country_code": "AU",
+      "country_name": "Australia"
+    },
+    {
+      "source": "BBC World",
+      "title": "Dune distributor apologises for costume designer's comments after China premiere cancelled",
       "url": "https://www.bbc.co.uk/news/articles/c6y80857zv9no?at_medium=RSS&at_campaign=rss",
       "summary": "Cinemas in several Chinese cities have also pulled advance screenings.",
       "published_at": "2026-12-19T12:37:58Z",
@@ -47,7 +83,7 @@
       "country_name": "Japan"
     },
     {
-      "source": "BBC Asia",
+      "source": "BBC World",
       "title": "I make unsettling, spiky outfits out of the tools I used as a child labourer",
       "url": "https://www.bbc.co.uk/news/articles/credq33yx69vo?at_medium=RSS&at_campaign=rss",
       "summary": "Abbas Mandegar showed his work at Paris Fashion Week this year, after escaping poverty as a child.",
@@ -378,15 +414,6 @@
       "published_at": "2026-12-16T18:09:42Z",
       "country_code": "RU",
       "country_name": "Russia"
-    },
-    {
-      "source": "BBC Europe",
-      "title": "US envoys Kushner and Witkoff attend largest Ukraine-Russia prisoner swap",
-      "url": "https://www.bbc.co.uk/news/articles/cwdr18prkzj2o?at_medium=RSS&at_campaign=rss",
-      "summary": "Over 2,000 prisoners-of-war were swapped between Tuesday and Wednesday in Belarus - the largest exchange of its kind since the start of Russ…",
-      "published_at": "2026-12-16T14:22:58Z",
-      "country_code": "US",
-      "country_name": "United States"
     },
     {
       "source": "BBC Europe",
@@ -825,7 +852,12 @@
     {
       "country_code": "US",
       "country_name": "United States",
-      "news_count": 21
+      "news_count": 20
+    },
+    {
+      "country_code": "GB",
+      "country_name": "United Kingdom",
+      "news_count": 8
     },
     {
       "country_code": "IL",
@@ -833,14 +865,9 @@
       "news_count": 8
     },
     {
-      "country_code": "GB",
-      "country_name": "United Kingdom",
-      "news_count": 7
-    },
-    {
       "country_code": "RU",
       "country_name": "Russia",
-      "news_count": 7
+      "news_count": 8
     },
     {
       "country_code": "IN",
@@ -856,6 +883,11 @@
       "country_code": "PS",
       "country_name": "Palestine",
       "news_count": 4
+    },
+    {
+      "country_code": "AU",
+      "country_name": "Australia",
+      "news_count": 3
     },
     {
       "country_code": "CN",
@@ -876,11 +908,6 @@
       "country_code": "ZA",
       "country_name": "South Africa",
       "news_count": 3
-    },
-    {
-      "country_code": "AU",
-      "country_name": "Australia",
-      "news_count": 2
     },
     {
       "country_code": "DE",
@@ -950,6 +977,11 @@
     {
       "country_code": "SD",
       "country_name": "Sudan",
+      "news_count": 1
+    },
+    {
+      "country_code": "UA",
+      "country_name": "Ukraine",
       "news_count": 1
     },
     {
