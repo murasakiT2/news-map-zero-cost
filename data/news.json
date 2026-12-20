@@ -1,12 +1,21 @@
 {
-  "generated_at": "2026-12-20T14:56:54Z",
+  "generated_at": "2026-12-20T18:58:53Z",
   "articles": [
+    {
+      "source": "BBC US & Canada",
+      "title": "Storm to cause 'problems with Christmas travel' in the US",
+      "url": "https://www.bbc.co.uk/news/videos/c8zxx613qq41o?at_medium=RSS&at_campaign=rss",
+      "summary": "BBC's weather presenter Tomasz Schafernaker explains what to expect ahead of the Christmas holidays in the US.",
+      "published_at": "2026-12-20T18:20:30Z",
+      "country_code": "US",
+      "country_name": "United States"
+    },
     {
       "source": "BBC World",
       "title": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
       "url": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
       "summary": "Services across the bridge have been suspended as officials inspect the structure for damage.",
-      "published_at": "2026-12-20T14:42:11Z",
+      "published_at": "2026-12-20T15:50:30Z",
       "country_code": "UA",
       "country_name": "Ukraine"
     },
@@ -236,7 +245,7 @@
       "country_name": "United States"
     },
     {
-      "source": "BBC World",
+      "source": "BBC US & Canada",
       "title": "Watch: Why is the US population growing at its lowest rate in history?",
       "url": "https://www.bbc.co.uk/news/videos/c6zxvv75501po?at_medium=RSS&at_campaign=rss",
       "summary": "The BBC's Stephanie Hegarty looks at the factors behind the downward trend and what it could mean for the future.",
@@ -825,7 +834,7 @@
     {
       "country_code": "US",
       "country_name": "United States",
-      "news_count": 21
+      "news_count": 22
     },
     {
       "country_code": "GB",
