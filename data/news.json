@@ -1,6 +1,42 @@
 {
-  "generated_at": "2026-12-25T14:23:57Z",
+  "generated_at": "2026-12-25T19:58:14Z",
   "articles": [
+    {
+      "source": "BBC World",
+      "title": "South African influencer Sbahle Mpisane, 33, found dead in Johannesburg",
+      "url": "https://www.bbc.co.uk/news/articles/c3ewwx2r91eko?at_medium=RSS&at_campaign=rss",
+      "summary": "Police say Mpisane, a fitness influencer and reality TV star, had been stabbed.",
+      "published_at": "2026-12-25T19:26:38Z",
+      "country_code": "ZA",
+      "country_name": "South Africa"
+    },
+    {
+      "source": "BBC World",
+      "title": "US storms leave over 200,000 without power and travel disrupted on Christmas Day",
+      "url": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss",
+      "summary": "The northeast has been hardest hit, and more than 1,800 flights are delayed and 360 others cancelled so far.",
+      "published_at": "2026-12-25T17:30:13Z",
+      "country_code": "US",
+      "country_name": "United States"
+    },
+    {
+      "source": "BBC World",
+      "title": "Pope Leo prays for children in Ukraine, Gaza and Sudan in Christmas blessing",
+      "url": "https://www.bbc.co.uk/news/articles/crp331wp7gnlo?at_medium=RSS&at_campaign=rss",
+      "summary": "The pontiff spoke of the darkness of ongoing conflicts, as well as that experienced by the lonely and the homeless.",
+      "published_at": "2026-12-25T16:09:00Z",
+      "country_code": "UA",
+      "country_name": "Ukraine"
+    },
+    {
+      "source": "BBC World",
+      "title": "Why are tensions high between the US and Cuba right now?",
+      "url": "https://www.bbc.co.uk/news/articles/c6vggln8l99do?at_medium=RSS&at_campaign=rss",
+      "summary": "A series of economic sanctions and Trump's escalating threats of military action have pushed tensions with Cuba to a new high.",
+      "published_at": "2026-12-25T14:55:53Z",
+      "country_code": "US",
+      "country_name": "United States"
+    },
     {
       "source": "BBC World",
       "title": "China warns of global economic chaos over US chip law",
@@ -12,18 +48,9 @@
     },
     {
       "source": "BBC World",
-      "title": "US storms leave over 200,000 without power and travel disrupted on Christmas Day",
-      "url": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss",
-      "summary": "About 239,000 customers have lost power, mainly on the East Coast, and hundreds of flights are cancelled.",
-      "published_at": "2026-12-25T13:26:26Z",
-      "country_code": "US",
-      "country_name": "United States"
-    },
-    {
-      "source": "BBC World",
       "title": "Russia and Ukraine Christmas truce holds but Kremlin resists calls to extend it",
       "url": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss",
-      "summary": "Both sides accused each other of violations but neither reported major strikes on the second of three short ceasefires.",
+      "summary": "Both sides accused each other of violations but neither reported major strikes on the first of three short ceasefires.",
       "published_at": "2026-12-25T13:03:48Z",
       "country_code": "RU",
       "country_name": "Russia"
@@ -45,15 +72,6 @@
       "published_at": "2026-12-25T00:09:13Z",
       "country_code": "KE",
       "country_name": "Kenya"
-    },
-    {
-      "source": "BBC US & Canada",
-      "title": "Why are tensions high between the US and Cuba right now?",
-      "url": "https://www.bbc.co.uk/news/articles/c6vggln8l99do?at_medium=RSS&at_campaign=rss",
-      "summary": "A series of economic sanctions and Trump's escalating threats of military action have pushed tensions with Cuba to a new high.",
-      "published_at": "2026-12-24T21:56:13Z",
-      "country_code": "US",
-      "country_name": "United States"
     },
     {
       "source": "BBC World",
@@ -227,7 +245,7 @@
       "country_name": "South Korea"
     },
     {
-      "source": "BBC World",
+      "source": "BBC Asia",
       "title": "Fried chicken, strawberry cake and a date: Christmas, Japanese style",
       "url": "https://www.bbc.co.uk/news/articles/c5zjrr4vj3gno?at_medium=RSS&at_campaign=rss",
       "summary": "Japan has its version of Christmas - with lights, cake and, often, a date",
@@ -315,15 +333,6 @@
       "published_at": "2026-12-23T13:44:37Z",
       "country_code": "US",
       "country_name": "United States"
-    },
-    {
-      "source": "BBC Africa",
-      "title": "Kenya declares itself free of Ebola after 42 days with no new cases",
-      "url": "https://www.bbc.co.uk/news/articles/cqm22902kn23o?at_medium=RSS&at_campaign=rss",
-      "summary": "Kenya has had a total of nine cases and two deaths, all linked to the first infection.",
-      "published_at": "2026-12-23T11:09:01Z",
-      "country_code": "KE",
-      "country_name": "Kenya"
     },
     {
       "source": "BBC Latin America",
@@ -830,7 +839,7 @@
     {
       "country_code": "UA",
       "country_name": "Ukraine",
-      "news_count": 7
+      "news_count": 8
     },
     {
       "country_code": "GB",
@@ -848,8 +857,8 @@
       "news_count": 4
     },
     {
-      "country_code": "KE",
-      "country_name": "Kenya",
+      "country_code": "ZA",
+      "country_name": "South Africa",
       "news_count": 4
     },
     {
@@ -873,13 +882,13 @@
       "news_count": 3
     },
     {
-      "country_code": "NG",
-      "country_name": "Nigeria",
+      "country_code": "KE",
+      "country_name": "Kenya",
       "news_count": 3
     },
     {
-      "country_code": "ZA",
-      "country_name": "South Africa",
+      "country_code": "NG",
+      "country_name": "Nigeria",
       "news_count": 3
     },
     {
