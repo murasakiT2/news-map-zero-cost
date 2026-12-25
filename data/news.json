@@ -1,23 +1,32 @@
 {
-  "generated_at": "2026-12-25T06:38:34Z",
+  "generated_at": "2026-12-25T14:23:57Z",
   "articles": [
     {
       "source": "BBC World",
-      "title": "Pope prays for 'peace of Christmas' as Ukraine and Russia truce holds",
-      "url": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss",
-      "summary": "The pontiff's comments come as a 48-hour Christmas ceasefire between Russia and Ukraine appears to be largely holding.",
-      "published_at": "2026-12-25T05:56:40Z",
-      "country_code": "RU",
-      "country_name": "Russia"
+      "title": "China warns of global economic chaos over US chip law",
+      "url": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
+      "summary": "Trump has acknowledged that the legislation would \"likely cause a large-scale trade war, and worse\".",
+      "published_at": "2026-12-25T14:01:20Z",
+      "country_code": "US",
+      "country_name": "United States"
     },
     {
       "source": "BBC World",
-      "title": "Christmas Eve storms bring flight chaos and flood warnings to US",
-      "url": "https://www.bbc.co.uk/news/articles/c6n88g99jy72o?at_medium=RSS&at_campaign=rss",
-      "summary": "Alongside travel disruption, flood warnings were in place for coastal areas of the US and Canada, including parts of Connecticut.",
-      "published_at": "2026-12-25T01:21:15Z",
+      "title": "US storms leave over 200,000 without power and travel disrupted on Christmas Day",
+      "url": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss",
+      "summary": "About 239,000 customers have lost power, mainly on the East Coast, and hundreds of flights are cancelled.",
+      "published_at": "2026-12-25T13:26:26Z",
       "country_code": "US",
       "country_name": "United States"
+    },
+    {
+      "source": "BBC World",
+      "title": "Russia and Ukraine Christmas truce holds but Kremlin resists calls to extend it",
+      "url": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss",
+      "summary": "Both sides accused each other of violations but neither reported major strikes on the second of three short ceasefires.",
+      "published_at": "2026-12-25T13:03:48Z",
+      "country_code": "RU",
+      "country_name": "Russia"
     },
     {
       "source": "BBC World",
@@ -29,7 +38,7 @@
       "country_name": "Bangladesh"
     },
     {
-      "source": "BBC Africa",
+      "source": "BBC World",
       "title": "The Nairobi roundabout home to 50 churches",
       "url": "https://www.bbc.co.uk/news/articles/crq88298l0nlo?at_medium=RSS&at_campaign=rss",
       "summary": "The roundabout lies on one on Nairobi's busiest roads, but the churches now face an uncertain future.",
@@ -164,15 +173,6 @@
       "country_name": "Ukraine"
     },
     {
-      "source": "BBC World",
-      "title": "Peru landslide death toll jumps as rescue efforts continue",
-      "url": "https://www.bbc.co.uk/news/articles/c84gg2pgvzgzo?at_medium=RSS&at_campaign=rss",
-      "summary": "Heavy rains caused a landslide that destroyed homes, wiped out part of a highway and buried vehicles under mud and rock.",
-      "published_at": "2026-12-24T13:07:54Z",
-      "country_code": "PE",
-      "country_name": "Peru"
-    },
-    {
       "source": "BBC Europe",
       "title": "Musk's SpaceX says it restricted satellite speeds in Ukraine over drone warfare",
       "url": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss",
@@ -182,7 +182,7 @@
       "country_name": "Ukraine"
     },
     {
-      "source": "BBC World",
+      "source": "BBC Asia",
       "title": "Why Sheikh Hasina's vow to return is dividing Bangladesh",
       "url": "https://www.bbc.co.uk/news/articles/crn44yd9q1d5o?at_medium=RSS&at_campaign=rss",
       "summary": "What to know about Sheikh Hasina's promised return to Bangladesh, where she faces the death sentence.",
@@ -825,7 +825,7 @@
     {
       "country_code": "US",
       "country_name": "United States",
-      "news_count": 23
+      "news_count": 24
     },
     {
       "country_code": "UA",
@@ -908,11 +908,6 @@
       "news_count": 2
     },
     {
-      "country_code": "PE",
-      "country_name": "Peru",
-      "news_count": 2
-    },
-    {
       "country_code": "BE",
       "country_name": "Belgium",
       "news_count": 1
@@ -945,6 +940,11 @@
     {
       "country_code": "NL",
       "country_name": "Netherlands",
+      "news_count": 1
+    },
+    {
+      "country_code": "PE",
+      "country_name": "Peru",
       "news_count": 1
     },
     {
