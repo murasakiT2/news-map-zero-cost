@@ -1,14 +1,50 @@
 {
-  "generated_at": "2026-12-26T10:42:51Z",
+  "generated_at": "2026-12-26T16:42:28Z",
   "articles": [
+    {
+      "source": "BBC World",
+      "title": "Unrest grows in Bangladesh border town ahead of Sheikh Hasina's planned return",
+      "url": "https://www.bbc.co.uk/news/articles/cqrkk011ggjno?at_medium=RSS&at_campaign=rss",
+      "summary": "Awami League activists erect barricades as police boost security ahead of the ex-PM's planned return.",
+      "published_at": "2026-12-26T16:14:23Z",
+      "country_code": "BD",
+      "country_name": "Bangladesh"
+    },
+    {
+      "source": "BBC World",
+      "title": "US storm continues to disrupt holiday travel",
+      "url": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss",
+      "summary": "The US northeast was hardest hit on Christmas, and flight delays and cancellations continue into Saturday morning.",
+      "published_at": "2026-12-26T15:12:08Z",
+      "country_code": "US",
+      "country_name": "United States"
+    },
+    {
+      "source": "BBC World",
+      "title": "Finland accuses Russia of new airspace violation, days after shooting down suspected missile",
+      "url": "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo?at_medium=RSS&at_campaign=rss",
+      "summary": "Finland's defence minister said it took the \"suspected territorial violation\" seriously and an investigation has been launched.",
+      "published_at": "2026-12-26T13:50:26Z",
+      "country_code": "RU",
+      "country_name": "Russia"
+    },
     {
       "source": "BBC World",
       "title": "Russia resumes strikes across Ukraine after ceasefire ends",
       "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
-      "summary": "One person was killed and 13 others injured in a strike in Kyiv, with attacks also reported in Zaporizhzhia and Odessa.",
-      "published_at": "2026-12-26T09:35:19Z",
+      "summary": "One person was killed and 13 others injured in a strike in Kyiv, with attacks also reported in Zaporizhzhia and Odesa.",
+      "published_at": "2026-12-26T13:05:14Z",
       "country_code": "RU",
       "country_name": "Russia"
+    },
+    {
+      "source": "BBC World",
+      "title": "At least 14 elderly people killed in retirement home fire in Brazil",
+      "url": "https://www.bbc.co.uk/news/articles/cmy5530nvexxo?at_medium=RSS&at_campaign=rss",
+      "summary": "A number of others were rescued from the facility in the southern Santa Catarina state, officials say.",
+      "published_at": "2026-12-26T12:10:29Z",
+      "country_code": "BR",
+      "country_name": "Brazil"
     },
     {
       "source": "BBC World",
@@ -18,15 +54,6 @@
       "published_at": "2026-12-26T07:05:51Z",
       "country_code": "PK",
       "country_name": "Pakistan"
-    },
-    {
-      "source": "BBC World",
-      "title": "At least 14 elderly killed in retirement home fire in southern Brazil",
-      "url": "https://www.bbc.co.uk/news/articles/cmy5530nvexxo?at_medium=RSS&at_campaign=rss",
-      "summary": "A number of other people were rescued from the facility in the southern Santa Catarina state, officials say.",
-      "published_at": "2026-12-26T05:23:39Z",
-      "country_code": "BR",
-      "country_name": "Brazil"
     },
     {
       "source": "BBC World",
@@ -47,22 +74,13 @@
       "country_name": "India"
     },
     {
-      "source": "BBC Africa",
+      "source": "BBC World",
       "title": "Love Is Blind South Africa fuels debate over paying bride prices",
       "url": "https://www.bbc.co.uk/news/articles/c6grrygj2ndwo?at_medium=RSS&at_campaign=rss",
       "summary": "While some say it is part of tradition, others argue that paying lobola can leave women feeling owned.",
       "published_at": "2026-12-26T00:02:20Z",
       "country_code": "ZA",
       "country_name": "South Africa"
-    },
-    {
-      "source": "BBC World",
-      "title": "US storms leave thousands without power and travel disrupted on Christmas Day",
-      "url": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss",
-      "summary": "The northeast has been hardest hit, and more than 2,700 flights have been delayed and 400 cancelled so far.",
-      "published_at": "2026-12-25T21:15:05Z",
-      "country_code": "US",
-      "country_name": "United States"
     },
     {
       "source": "BBC World",
@@ -162,15 +180,6 @@
       "published_at": "2026-12-24T16:40:54Z",
       "country_code": "NL",
       "country_name": "Netherlands"
-    },
-    {
-      "source": "BBC World",
-      "title": "At least 19 people killed in suicide bombing at Pakistan funeral",
-      "url": "https://www.bbc.co.uk/news/articles/c3j44v14x8wzo?at_medium=RSS&at_campaign=rss",
-      "summary": "Local media reports suggest the death toll from the explosion in the Khyber Pakhtunkhwa province may rise further.",
-      "published_at": "2026-12-24T15:31:12Z",
-      "country_code": "PK",
-      "country_name": "Pakistan"
     },
     {
       "source": "BBC US & Canada",
@@ -288,15 +297,6 @@
       "published_at": "2026-12-23T16:54:36Z",
       "country_code": "RU",
       "country_name": "Russia"
-    },
-    {
-      "source": "BBC Africa",
-      "title": "Nigeria blacklists suspected financiers of terror groups and freezes their accounts",
-      "url": "https://www.bbc.co.uk/news/articles/cw1mm9vyv0yzo?at_medium=RSS&at_campaign=rss",
-      "summary": "Nigeria sanctions those suspected of financing jihadist groups Ansaru and Iswap as well as Ipob separatists.",
-      "published_at": "2026-12-23T16:21:39Z",
-      "country_code": "NG",
-      "country_name": "Nigeria"
     },
     {
       "source": "BBC US & Canada",
@@ -749,6 +749,15 @@
       "country_name": "Iran"
     },
     {
+      "source": "BBC Africa",
+      "title": "Ukraine shares video of strikes on Russian ships off Libya",
+      "url": "https://www.bbc.co.uk/news/videos/c6wy93q5wwqvo?at_medium=RSS&at_campaign=rss",
+      "summary": "President Zelensky said a Russia warship was sunk, with a Russian cargo ship also hit.",
+      "published_at": "2026-11-23T11:34:10Z",
+      "country_code": "RU",
+      "country_name": "Russia"
+    },
+    {
       "source": "BBC Middle East",
       "title": "Houthi rebel advance in Yemen may further destabilise global economy",
       "url": "https://www.bbc.co.uk/news/articles/cmy97qperq9eo?at_medium=RSS&at_campaign=rss",
@@ -756,6 +765,15 @@
       "published_at": "2026-11-16T21:40:07Z",
       "country_code": "IR",
       "country_name": "Iran"
+    },
+    {
+      "source": "BBC Africa",
+      "title": "Watch: Vinícius Jr's surprise message to boy who received prosthetic legs after Sudan drone strike",
+      "url": "https://www.bbc.co.uk/news/videos/cm894wg251pzo?at_medium=RSS&at_campaign=rss",
+      "summary": "Real Madrid player Vinícius Jr sent a surprise message to 13-year-old fan Zaher who lost both his legs after being hit by a drone in Khartou…",
+      "published_at": "2026-11-11T09:28:36Z",
+      "country_code": "ES",
+      "country_name": "Spain"
     },
     {
       "source": "BBC Middle East",
@@ -797,6 +815,11 @@
       "news_count": 6
     },
     {
+      "country_code": "RU",
+      "country_name": "Russia",
+      "news_count": 6
+    },
+    {
       "country_code": "UA",
       "country_name": "Ukraine",
       "news_count": 5
@@ -817,9 +840,9 @@
       "news_count": 4
     },
     {
-      "country_code": "RU",
-      "country_name": "Russia",
-      "news_count": 4
+      "country_code": "BD",
+      "country_name": "Bangladesh",
+      "news_count": 3
     },
     {
       "country_code": "CA",
@@ -842,18 +865,13 @@
       "news_count": 3
     },
     {
-      "country_code": "NG",
-      "country_name": "Nigeria",
-      "news_count": 3
-    },
-    {
-      "country_code": "BD",
-      "country_name": "Bangladesh",
+      "country_code": "BR",
+      "country_name": "Brazil",
       "news_count": 2
     },
     {
-      "country_code": "BR",
-      "country_name": "Brazil",
+      "country_code": "ES",
+      "country_name": "Spain",
       "news_count": 2
     },
     {
@@ -862,13 +880,13 @@
       "news_count": 2
     },
     {
-      "country_code": "PE",
-      "country_name": "Peru",
+      "country_code": "NG",
+      "country_name": "Nigeria",
       "news_count": 2
     },
     {
-      "country_code": "PK",
-      "country_name": "Pakistan",
+      "country_code": "PE",
+      "country_name": "Peru",
       "news_count": 2
     },
     {
@@ -879,11 +897,6 @@
     {
       "country_code": "BE",
       "country_name": "Belgium",
-      "news_count": 1
-    },
-    {
-      "country_code": "ES",
-      "country_name": "Spain",
       "news_count": 1
     },
     {
@@ -909,6 +922,11 @@
     {
       "country_code": "NL",
       "country_name": "Netherlands",
+      "news_count": 1
+    },
+    {
+      "country_code": "PK",
+      "country_name": "Pakistan",
       "news_count": 1
     },
     {
