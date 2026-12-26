@@ -1,6 +1,42 @@
 {
-  "generated_at": "2026-12-26T03:45:51Z",
+  "generated_at": "2026-12-26T10:42:51Z",
   "articles": [
+    {
+      "source": "BBC World",
+      "title": "Russia resumes strikes across Ukraine after ceasefire ends",
+      "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
+      "summary": "One person was killed and 13 others injured in a strike in Kyiv, with attacks also reported in Zaporizhzhia and Odessa.",
+      "published_at": "2026-12-26T09:35:19Z",
+      "country_code": "RU",
+      "country_name": "Russia"
+    },
+    {
+      "source": "BBC World",
+      "title": "Al Jazeera network banned from operating in Pakistan",
+      "url": "https://www.bbc.co.uk/news/articles/cqz00rxr929lo?at_medium=RSS&at_campaign=rss",
+      "summary": "The broadcaster says the move, made in part because of its coverage of a militant attack, undermines press freedom.",
+      "published_at": "2026-12-26T07:05:51Z",
+      "country_code": "PK",
+      "country_name": "Pakistan"
+    },
+    {
+      "source": "BBC World",
+      "title": "At least 14 elderly killed in retirement home fire in southern Brazil",
+      "url": "https://www.bbc.co.uk/news/articles/cmy5530nvexxo?at_medium=RSS&at_campaign=rss",
+      "summary": "A number of other people were rescued from the facility in the southern Santa Catarina state, officials say.",
+      "published_at": "2026-12-26T05:23:39Z",
+      "country_code": "BR",
+      "country_name": "Brazil"
+    },
+    {
+      "source": "BBC World",
+      "title": "Japan's defence minister admits failures over soldier's death",
+      "url": "https://www.bbc.co.uk/news/articles/cwy88y54lv9jo?at_medium=RSS&at_campaign=rss",
+      "summary": "The case of a young soldier allegedly beaten to death during a training session has shocked Japan.",
+      "published_at": "2026-12-26T05:10:00Z",
+      "country_code": "JP",
+      "country_name": "Japan"
+    },
     {
       "source": "BBC World",
       "title": "Cockroaches, memes and cricket: What got India talking in 2026",
@@ -9,15 +45,6 @@
       "published_at": "2026-12-26T02:46:24Z",
       "country_code": "IN",
       "country_name": "India"
-    },
-    {
-      "source": "BBC World",
-      "title": "Russia launches missile attack on Kyiv after Christmas ceasefire expires",
-      "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
-      "summary": "Kyiv Mayor Vitaly Klitschko reported explosions in the city, urging residents to shelter.",
-      "published_at": "2026-12-26T02:03:46Z",
-      "country_code": "RU",
-      "country_name": "Russia"
     },
     {
       "source": "BBC Africa",
@@ -38,7 +65,7 @@
       "country_name": "United States"
     },
     {
-      "source": "BBC US & Canada",
+      "source": "BBC World",
       "title": "Bruce Willis' wife calls for US dementia registry",
       "url": "https://www.bbc.co.uk/news/articles/cm4ggpd407ljo?at_medium=RSS&at_campaign=rss",
       "summary": "Emma Heming Willis says it would increase research into the condition that has taken her husband's ability to say his famous movie line.",
@@ -110,16 +137,7 @@
       "country_name": "United States"
     },
     {
-      "source": "BBC World",
-      "title": "Why talk of US military action against Cuba is growing",
-      "url": "https://www.bbc.co.uk/news/videos/ckedd9l0edl9o?at_medium=RSS&at_campaign=rss",
-      "summary": "BBC's Ione Wells explains three reasons why speculation about possible US military action against Cuba is intensifying.",
-      "published_at": "2026-12-24T19:30:36Z",
-      "country_code": "US",
-      "country_name": "United States"
-    },
-    {
-      "source": "BBC World",
+      "source": "BBC US & Canada",
       "title": "Demand for cash jumps in Canada after cyber-attack warning",
       "url": "https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo?at_medium=RSS&at_campaign=rss",
       "summary": "Some Canadians have reported problems withdrawing cash after Ottawa advised residents to keep some on hand in case a cyber-attack or digital…",
@@ -128,7 +146,7 @@
       "country_name": "Canada"
     },
     {
-      "source": "BBC World",
+      "source": "BBC Europe",
       "title": "Belgium's king uses Christmas message to call for end to political crisis",
       "url": "https://www.bbc.co.uk/news/articles/c65yyrjn18vno?at_medium=RSS&at_campaign=rss",
       "summary": "King Philippe accuses \"partisan interests\" of prevailing over \"the common good\" in his speech following the resignation of the prime ministe…",
@@ -180,6 +198,15 @@
       "published_at": "2026-12-24T14:15:54Z",
       "country_code": "UA",
       "country_name": "Ukraine"
+    },
+    {
+      "source": "BBC Latin America",
+      "title": "Peru landslide death toll jumps as rescue efforts continue",
+      "url": "https://www.bbc.co.uk/news/articles/c84gg2pgvzgzo?at_medium=RSS&at_campaign=rss",
+      "summary": "Heavy rains caused a landslide that destroyed homes, wiped out part of a highway and buried vehicles under mud and rock.",
+      "published_at": "2026-12-24T13:07:54Z",
+      "country_code": "PE",
+      "country_name": "Peru"
     },
     {
       "source": "BBC Europe",
@@ -234,15 +261,6 @@
       "published_at": "2026-12-24T03:20:17Z",
       "country_code": "KR",
       "country_name": "South Korea"
-    },
-    {
-      "source": "BBC Asia",
-      "title": "Fried chicken, strawberry cake and a date: Christmas, Japanese style",
-      "url": "https://www.bbc.co.uk/news/articles/c5zjrr4vj3gno?at_medium=RSS&at_campaign=rss",
-      "summary": "Japan has its version of Christmas - with lights, cake and, often, a date",
-      "published_at": "2026-12-23T23:00:52Z",
-      "country_code": "JP",
-      "country_name": "Japan"
     },
     {
       "source": "BBC World",
@@ -533,24 +551,6 @@
       "country_name": "United Kingdom"
     },
     {
-      "source": "BBC Latin America",
-      "title": "Anglo American copper mine in Chile ordered to suspend operations after spill",
-      "url": "https://www.bbc.co.uk/news/articles/cm8686eyen6vo?at_medium=RSS&at_campaign=rss",
-      "summary": "Chile's environmental watchdog has ordered the mine, east of the capital, to halt work for 10 days.",
-      "published_at": "2026-12-19T19:07:20Z",
-      "country_code": "CL",
-      "country_name": "Chile"
-    },
-    {
-      "source": "BBC Asia",
-      "title": "Japan approves major defence spending boost in response to 'strong sense of crisis'",
-      "url": "https://www.bbc.co.uk/news/articles/c804w4evprzko?at_medium=RSS&at_campaign=rss",
-      "summary": "The plan said China was Japan's \"greatest strategic challenge\", prompting Beijing to accuse Tokyo of threatening regional peace.",
-      "published_at": "2026-12-19T03:10:23Z",
-      "country_code": "JP",
-      "country_name": "Japan"
-    },
-    {
       "source": "BBC Asia",
       "title": "I make unsettling, spiky outfits out of the tools I used as a child labourer",
       "url": "https://www.bbc.co.uk/news/articles/credq33yx69vo?at_medium=RSS&at_campaign=rss",
@@ -567,15 +567,6 @@
       "published_at": "2026-12-19T00:28:59Z",
       "country_code": "KE",
       "country_name": "Kenya"
-    },
-    {
-      "source": "BBC Latin America",
-      "title": "US soldier found guilty of wire fraud in $400,000 bet on Maduro's removal",
-      "url": "https://www.bbc.co.uk/news/articles/cwkgrrjdgek1o?at_medium=RSS&at_campaign=rss",
-      "summary": "Gannon Ken Van Dyke was acquitted on four other charges, including using confidential information unlawfully to bet on the Venezuelan leader…",
-      "published_at": "2026-12-19T00:12:39Z",
-      "country_code": "US",
-      "country_name": "United States"
     },
     {
       "source": "BBC Africa",
@@ -758,15 +749,6 @@
       "country_name": "Iran"
     },
     {
-      "source": "BBC Africa",
-      "title": "Ukraine shares video of strikes on Russian ships off Libya",
-      "url": "https://www.bbc.co.uk/news/videos/c6wy93q5wwqvo?at_medium=RSS&at_campaign=rss",
-      "summary": "President Zelensky said a Russia warship was sunk, with a Russian cargo ship also hit.",
-      "published_at": "2026-11-23T11:34:10Z",
-      "country_code": "RU",
-      "country_name": "Russia"
-    },
-    {
       "source": "BBC Middle East",
       "title": "Houthi rebel advance in Yemen may further destabilise global economy",
       "url": "https://www.bbc.co.uk/news/articles/cmy97qperq9eo?at_medium=RSS&at_campaign=rss",
@@ -807,17 +789,12 @@
     {
       "country_code": "US",
       "country_name": "United States",
-      "news_count": 24
+      "news_count": 22
     },
     {
       "country_code": "GB",
       "country_name": "United Kingdom",
       "news_count": 6
-    },
-    {
-      "country_code": "RU",
-      "country_name": "Russia",
-      "news_count": 5
     },
     {
       "country_code": "UA",
@@ -837,6 +814,11 @@
     {
       "country_code": "IR",
       "country_name": "Iran",
+      "news_count": 4
+    },
+    {
+      "country_code": "RU",
+      "country_name": "Russia",
       "news_count": 4
     },
     {
@@ -870,13 +852,23 @@
       "news_count": 2
     },
     {
-      "country_code": "JP",
-      "country_name": "Japan",
+      "country_code": "BR",
+      "country_name": "Brazil",
       "news_count": 2
     },
     {
       "country_code": "MX",
       "country_name": "Mexico",
+      "news_count": 2
+    },
+    {
+      "country_code": "PE",
+      "country_name": "Peru",
+      "news_count": 2
+    },
+    {
+      "country_code": "PK",
+      "country_name": "Pakistan",
       "news_count": 2
     },
     {
@@ -890,16 +882,6 @@
       "news_count": 1
     },
     {
-      "country_code": "BR",
-      "country_name": "Brazil",
-      "news_count": 1
-    },
-    {
-      "country_code": "CL",
-      "country_name": "Chile",
-      "news_count": 1
-    },
-    {
       "country_code": "ES",
       "country_name": "Spain",
       "news_count": 1
@@ -907,6 +889,11 @@
     {
       "country_code": "FR",
       "country_name": "France",
+      "news_count": 1
+    },
+    {
+      "country_code": "JP",
+      "country_name": "Japan",
       "news_count": 1
     },
     {
@@ -922,16 +909,6 @@
     {
       "country_code": "NL",
       "country_name": "Netherlands",
-      "news_count": 1
-    },
-    {
-      "country_code": "PE",
-      "country_name": "Peru",
-      "news_count": 1
-    },
-    {
-      "country_code": "PK",
-      "country_name": "Pakistan",
       "news_count": 1
     },
     {
