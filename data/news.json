@@ -1,14 +1,32 @@
 {
-  "generated_at": "2026-12-25T23:40:34Z",
+  "generated_at": "2026-12-26T03:45:51Z",
   "articles": [
+    {
+      "source": "BBC World",
+      "title": "Cockroaches, memes and cricket: What got India talking in 2026",
+      "url": "https://www.bbc.co.uk/news/articles/c6x22n1gle1do?at_medium=RSS&at_campaign=rss",
+      "summary": "Here are some of the memes, personalities and moments that defined the Indian internet this year.",
+      "published_at": "2026-12-26T02:46:24Z",
+      "country_code": "IN",
+      "country_name": "India"
+    },
     {
       "source": "BBC World",
       "title": "Russia launches missile attack on Kyiv after Christmas ceasefire expires",
       "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
       "summary": "Kyiv Mayor Vitaly Klitschko reported explosions in the city, urging residents to shelter.",
-      "published_at": "2026-12-25T23:21:36Z",
+      "published_at": "2026-12-26T02:03:46Z",
       "country_code": "RU",
       "country_name": "Russia"
+    },
+    {
+      "source": "BBC Africa",
+      "title": "Love Is Blind South Africa fuels debate over paying bride prices",
+      "url": "https://www.bbc.co.uk/news/articles/c6grrygj2ndwo?at_medium=RSS&at_campaign=rss",
+      "summary": "While some say it is part of tradition, others argue that paying lobola can leave women feeling owned.",
+      "published_at": "2026-12-26T00:02:20Z",
+      "country_code": "ZA",
+      "country_name": "South Africa"
     },
     {
       "source": "BBC World",
@@ -243,15 +261,6 @@
       "published_at": "2026-12-23T21:06:20Z",
       "country_code": "US",
       "country_name": "United States"
-    },
-    {
-      "source": "BBC World",
-      "title": "'Mass urinal': The backpacker Christmas parties leaving Sydney beaches with a trashy hangover",
-      "url": "https://www.bbc.co.uk/news/articles/cmx22ln4xq17o?at_medium=RSS&at_campaign=rss",
-      "summary": "Tension over the alcohol-fuelled parties and the mountains of litter left behind has been building for years.",
-      "published_at": "2026-12-23T19:55:03Z",
-      "country_code": "AU",
-      "country_name": "Australia"
     },
     {
       "source": "BBC Europe",
@@ -767,15 +776,6 @@
       "country_name": "Iran"
     },
     {
-      "source": "BBC Africa",
-      "title": "Watch: Vinícius Jr's surprise message to boy who received prosthetic legs after Sudan drone strike",
-      "url": "https://www.bbc.co.uk/news/videos/cm894wg251pzo?at_medium=RSS&at_campaign=rss",
-      "summary": "Real Madrid player Vinícius Jr sent a surprise message to 13-year-old fan Zaher who lost both his legs after being hit by a drone in Khartou…",
-      "published_at": "2026-11-11T09:28:36Z",
-      "country_code": "ES",
-      "country_name": "Spain"
-    },
-    {
       "source": "BBC Middle East",
       "title": "US midterm results spark fears in Israel over future of two countries' ties",
       "url": "https://www.bbc.co.uk/news/articles/cx30ee8018lvo?at_medium=RSS&at_campaign=rss",
@@ -825,13 +825,18 @@
       "news_count": 5
     },
     {
-      "country_code": "IR",
-      "country_name": "Iran",
+      "country_code": "ZA",
+      "country_name": "South Africa",
+      "news_count": 5
+    },
+    {
+      "country_code": "IN",
+      "country_name": "India",
       "news_count": 4
     },
     {
-      "country_code": "ZA",
-      "country_name": "South Africa",
+      "country_code": "IR",
+      "country_name": "Iran",
       "news_count": 4
     },
     {
@@ -850,11 +855,6 @@
       "news_count": 3
     },
     {
-      "country_code": "IN",
-      "country_name": "India",
-      "news_count": 3
-    },
-    {
       "country_code": "KE",
       "country_name": "Kenya",
       "news_count": 3
@@ -865,18 +865,8 @@
       "news_count": 3
     },
     {
-      "country_code": "AU",
-      "country_name": "Australia",
-      "news_count": 2
-    },
-    {
       "country_code": "BD",
       "country_name": "Bangladesh",
-      "news_count": 2
-    },
-    {
-      "country_code": "ES",
-      "country_name": "Spain",
       "news_count": 2
     },
     {
@@ -888,6 +878,11 @@
       "country_code": "MX",
       "country_name": "Mexico",
       "news_count": 2
+    },
+    {
+      "country_code": "AU",
+      "country_name": "Australia",
+      "news_count": 1
     },
     {
       "country_code": "BE",
@@ -902,6 +897,11 @@
     {
       "country_code": "CL",
       "country_name": "Chile",
+      "news_count": 1
+    },
+    {
+      "country_code": "ES",
+      "country_name": "Spain",
       "news_count": 1
     },
     {
