@@ -1,21 +1,12 @@
 {
-  "generated_at": "2026-12-27T00:13:13Z",
+  "generated_at": "2026-12-27T06:10:01Z",
   "articles": [
-    {
-      "source": "BBC World",
-      "title": "Hezbollah's top military commander targeted in air strike, Israel says",
-      "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
-      "summary": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
-      "published_at": "2026-12-26T21:38:10Z",
-      "country_code": "IL",
-      "country_name": "Israel"
-    },
     {
       "source": "BBC US & Canada",
       "title": "US ambassador says Cuba's regime is 'shaky' as military activity draws attention",
       "url": "https://www.bbc.co.uk/news/articles/cmn44xd9ndxzo?at_medium=RSS&at_campaign=rss",
       "summary": "UN ambassador Mike Waltz's remarks come as speculation grows that the US is considering taking military action against its Caribbean neighbo…",
-      "published_at": "2026-12-26T21:21:45Z",
+      "published_at": "2026-12-27T02:07:06Z",
       "country_code": "US",
       "country_name": "United States"
     },
@@ -651,15 +642,6 @@
     },
     {
       "source": "BBC Africa",
-      "title": "In pictures: Lagos holds pet carnival in bid for Guinness World Record",
-      "url": "https://www.bbc.co.uk/news/articles/cqlykmdj3w28o?at_medium=RSS&at_campaign=rss",
-      "summary": "Organisers attempted to break the record for the largest gathering of pets in Africa.",
-      "published_at": "2026-12-14T14:56:59Z",
-      "country_code": "NG",
-      "country_name": "Nigeria"
-    },
-    {
-      "source": "BBC Africa",
       "title": "'My world fell apart' - Cuban migrant deported by US to Central African Republic",
       "url": "https://www.bbc.co.uk/news/videos/cq4gn63p2d35o?at_medium=RSS&at_campaign=rss",
       "summary": "The BBC's Tom Bateman looks at the impact of the Trump administration's so-called third country deportations programme, which deports migran…",
@@ -834,11 +816,6 @@
       "news_count": 4
     },
     {
-      "country_code": "IL",
-      "country_name": "Israel",
-      "news_count": 4
-    },
-    {
       "country_code": "IN",
       "country_name": "India",
       "news_count": 4
@@ -869,13 +846,13 @@
       "news_count": 3
     },
     {
-      "country_code": "KE",
-      "country_name": "Kenya",
+      "country_code": "IL",
+      "country_name": "Israel",
       "news_count": 3
     },
     {
-      "country_code": "NG",
-      "country_name": "Nigeria",
+      "country_code": "KE",
+      "country_name": "Kenya",
       "news_count": 3
     },
     {
@@ -886,6 +863,11 @@
     {
       "country_code": "MX",
       "country_name": "Mexico",
+      "news_count": 2
+    },
+    {
+      "country_code": "NG",
+      "country_name": "Nigeria",
       "news_count": 2
     },
     {
