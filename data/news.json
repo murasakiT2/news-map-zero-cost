@@ -1,6 +1,42 @@
 {
-  "generated_at": "2026-12-27T13:44:36Z",
+  "generated_at": "2026-12-27T18:38:05Z",
   "articles": [
+    {
+      "source": "BBC US & Canada",
+      "title": "US northeast braces for another powerful winter storm",
+      "url": "https://www.bbc.co.uk/news/articles/c3x22jev7rpqo?at_medium=RSS&at_campaign=rss",
+      "summary": "Major cities including New York, Philadelphia and Washington are under flood watches ahead of a powerful nor'easter forecast to sweep throug…",
+      "published_at": "2026-12-27T17:48:06Z",
+      "country_code": "US",
+      "country_name": "United States"
+    },
+    {
+      "source": "BBC World",
+      "title": "'This is a show of defiance': Crowds gather for Hezbollah commander's funeral procession",
+      "url": "https://www.bbc.co.uk/news/videos/cmjrr8nyyrjyo?at_medium=RSS&at_campaign=rss",
+      "summary": "The funeral comes after Israel's military assassinated Hezbollah's top military commander in an air strike to the south of Beirut.",
+      "published_at": "2026-12-27T16:40:24Z",
+      "country_code": "IL",
+      "country_name": "Israel"
+    },
+    {
+      "source": "BBC World",
+      "title": "Historic Paris BHV department store closes after 170 years",
+      "url": "https://www.bbc.co.uk/news/articles/c60rrq5gnxpro?at_medium=RSS&at_campaign=rss",
+      "summary": "The closure of the famous store, which opened in 1856, follows years of difficulties and recent failed takeover bids.",
+      "published_at": "2026-12-27T16:09:39Z",
+      "country_code": "FR",
+      "country_name": "France"
+    },
+    {
+      "source": "BBC Africa",
+      "title": "Atkinson keeps England alive in gripping Test",
+      "url": "https://www.bbc.co.uk/sport/cricket/articles/cm4ggxdxr5rpo?at_medium=RSS&at_campaign=rss",
+      "summary": "Gus Atkinson’s swashbuckling counter-attack keeps England alive on a thrilling second day of the second Test against South Africa at Centuri…",
+      "published_at": "2026-12-27T15:54:26Z",
+      "country_code": "GB",
+      "country_name": "United Kingdom"
+    },
     {
       "source": "BBC World",
       "title": "Two women killed by intercepted Houthi missile debris in Riyadh, officials say",
@@ -92,7 +128,7 @@
       "country_name": "Ukraine"
     },
     {
-      "source": "BBC World",
+      "source": "BBC Latin America",
       "title": "At least 14 elderly people killed in retirement home fire in Brazil",
       "url": "https://www.bbc.co.uk/news/articles/cmy5530nvexxo?at_medium=RSS&at_campaign=rss",
       "summary": "A number of others were rescued from the facility in the southern Santa Catarina state, officials say.",
@@ -110,7 +146,7 @@
       "country_name": "Pakistan"
     },
     {
-      "source": "BBC World",
+      "source": "BBC Asia",
       "title": "Japan's defence minister admits failures over soldier's death",
       "url": "https://www.bbc.co.uk/news/articles/cwy88y54lv9jo?at_medium=RSS&at_campaign=rss",
       "summary": "The case of a young soldier allegedly beaten to death during a training session has shocked Japan.",
@@ -128,7 +164,7 @@
       "country_name": "India"
     },
     {
-      "source": "BBC World",
+      "source": "BBC Africa",
       "title": "Love Is Blind South Africa fuels debate over paying bride prices",
       "url": "https://www.bbc.co.uk/news/articles/c6grrygj2ndwo?at_medium=RSS&at_campaign=rss",
       "summary": "While some say it is part of tradition, others argue that paying lobola can leave women feeling owned.",
@@ -191,7 +227,7 @@
       "country_name": "Kenya"
     },
     {
-      "source": "BBC World",
+      "source": "BBC Europe",
       "title": "'The silence frightens us': Ceasefire brings uneasy Christmas calm for Ukrainians",
       "url": "https://www.bbc.co.uk/news/videos/c37004k7zk2ro?at_medium=RSS&at_campaign=rss",
       "summary": "A family tells the BBC's Paul Adams how the Christmas truce brings little reprieve for the war-weary city of Sumy.",
@@ -785,15 +821,6 @@
       "country_name": "Iran"
     },
     {
-      "source": "BBC Africa",
-      "title": "Inside the Russia-Africa summit in Moscow",
-      "url": "https://www.bbc.co.uk/news/videos/cj75pkypyw3zo?at_medium=RSS&at_campaign=rss",
-      "summary": "More than 20 heads of state arrived at the summit.",
-      "published_at": "2026-10-29T12:00:06Z",
-      "country_code": "RU",
-      "country_name": "Russia"
-    },
-    {
       "source": "BBC Middle East",
       "title": "How could Israel break election deadlock? Here are four scenarios",
       "url": "https://www.bbc.co.uk/news/articles/cm62y46d97wwo?at_medium=RSS&at_campaign=rss",
@@ -807,7 +834,12 @@
     {
       "country_code": "US",
       "country_name": "United States",
-      "news_count": 22
+      "news_count": 23
+    },
+    {
+      "country_code": "GB",
+      "country_name": "United Kingdom",
+      "news_count": 6
     },
     {
       "country_code": "UA",
@@ -815,18 +847,13 @@
       "news_count": 6
     },
     {
-      "country_code": "GB",
-      "country_name": "United Kingdom",
-      "news_count": 5
-    },
-    {
-      "country_code": "RU",
-      "country_name": "Russia",
-      "news_count": 5
-    },
-    {
       "country_code": "CA",
       "country_name": "Canada",
+      "news_count": 4
+    },
+    {
+      "country_code": "IL",
+      "country_name": "Israel",
       "news_count": 4
     },
     {
@@ -840,6 +867,11 @@
       "news_count": 4
     },
     {
+      "country_code": "RU",
+      "country_name": "Russia",
+      "news_count": 4
+    },
+    {
       "country_code": "ZA",
       "country_name": "South Africa",
       "news_count": 4
@@ -847,11 +879,6 @@
     {
       "country_code": "CN",
       "country_name": "China",
-      "news_count": 3
-    },
-    {
-      "country_code": "IL",
-      "country_name": "Israel",
       "news_count": 3
     },
     {
@@ -872,6 +899,11 @@
     {
       "country_code": "ES",
       "country_name": "Spain",
+      "news_count": 2
+    },
+    {
+      "country_code": "FR",
+      "country_name": "France",
       "news_count": 2
     },
     {
@@ -902,11 +934,6 @@
     {
       "country_code": "EG",
       "country_name": "Egypt",
-      "news_count": 1
-    },
-    {
-      "country_code": "FR",
-      "country_name": "France",
       "news_count": 1
     },
     {
