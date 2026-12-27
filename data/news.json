@@ -1,12 +1,30 @@
 {
-  "generated_at": "2026-12-27T18:38:05Z",
+  "generated_at": "2026-12-27T22:42:32Z",
   "articles": [
+    {
+      "source": "BBC US & Canada",
+      "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
+      "url": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss",
+      "summary": "Donald Trump said the bill will damage the US relationship with China, but that he will still allow it to move forward without his signature…",
+      "published_at": "2026-12-27T22:34:25Z",
+      "country_code": "US",
+      "country_name": "United States"
+    },
     {
       "source": "BBC US & Canada",
       "title": "US northeast braces for another powerful winter storm",
       "url": "https://www.bbc.co.uk/news/articles/c3x22jev7rpqo?at_medium=RSS&at_campaign=rss",
       "summary": "Major cities including New York, Philadelphia and Washington are under flood watches ahead of a powerful nor'easter forecast to sweep throug…",
-      "published_at": "2026-12-27T17:48:06Z",
+      "published_at": "2026-12-27T22:04:40Z",
+      "country_code": "US",
+      "country_name": "United States"
+    },
+    {
+      "source": "BBC US & Canada",
+      "title": "Trump says he plans to ban US cash transfers to Somalia",
+      "url": "https://www.bbc.co.uk/news/articles/cqm223kp3py8o?at_medium=RSS&at_campaign=rss",
+      "summary": "The US president said he will sign an executive order to ban US remittances to Somalia, which receives an estimated $2bn a year in overseas …",
+      "published_at": "2026-12-27T21:44:15Z",
       "country_code": "US",
       "country_name": "United States"
     },
@@ -65,7 +83,7 @@
       "country_name": "Nigeria"
     },
     {
-      "source": "BBC World",
+      "source": "BBC Asia",
       "title": "Watch: Landslide captured on CCTV in Indonesia",
       "url": "https://www.bbc.co.uk/news/videos/c32lldq57wppo?at_medium=RSS&at_campaign=rss",
       "summary": "The landslide in the Mandeh area caused power outages and damage to roads and vehicles.",
@@ -119,7 +137,7 @@
       "country_name": "United States"
     },
     {
-      "source": "BBC World",
+      "source": "BBC Europe",
       "title": "Zelensky warns of potential 'massive' Russian strikes ahead of next ceasefire",
       "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
       "summary": "His warning comes after one person was killed and 13 others injured in a strike in Kyiv, with attacks also reported in Zaporizhzhia and Odes…",
@@ -189,15 +207,6 @@
       "published_at": "2026-12-25T21:01:04Z",
       "country_code": "US",
       "country_name": "United States"
-    },
-    {
-      "source": "BBC Africa",
-      "title": "South African influencer Sbahle Mpisane, 33, found dead in Johannesburg",
-      "url": "https://www.bbc.co.uk/news/articles/c3ewwx2r91eko?at_medium=RSS&at_campaign=rss",
-      "summary": "Police say Mpisane, a fitness influencer and reality TV star, had been stabbed.",
-      "published_at": "2026-12-25T19:26:38Z",
-      "country_code": "ZA",
-      "country_name": "South Africa"
     },
     {
       "source": "BBC Europe",
@@ -443,24 +452,6 @@
       "country_name": "China"
     },
     {
-      "source": "BBC Europe",
-      "title": "Alleged Serbian war criminal to be extradited from UK",
-      "url": "https://www.bbc.co.uk/news/articles/cx300l79q1zdo?at_medium=RSS&at_campaign=rss",
-      "summary": "Boro Marusic is to face trial in Croatia over alleged war crimes committed in 1991.",
-      "published_at": "2026-12-22T17:48:49Z",
-      "country_code": "GB",
-      "country_name": "United Kingdom"
-    },
-    {
-      "source": "BBC Europe",
-      "title": "Spain's Supreme Court upholds Luis Rubiales conviction over World Cup kiss",
-      "url": "https://www.bbc.co.uk/news/articles/ck799nqplw8eo?at_medium=RSS&at_campaign=rss",
-      "summary": "Rubiales was convicted for kissing captain Jenni Hermoso without her consent after the 2023 World Cup final.",
-      "published_at": "2026-12-22T16:41:08Z",
-      "country_code": "ES",
-      "country_name": "Spain"
-    },
-    {
       "source": "BBC Latin America",
       "title": "Top Democrat says a US invasion of Cuba would be an 'invitation to disaster'",
       "url": "https://www.bbc.co.uk/news/articles/ckddd7d41nljo?at_medium=RSS&at_campaign=rss",
@@ -540,15 +531,6 @@
       "published_at": "2026-12-21T18:03:26Z",
       "country_code": "US",
       "country_name": "United States"
-    },
-    {
-      "source": "BBC Asia",
-      "title": "China detains 60 people in diseased pork scandal",
-      "url": "https://www.bbc.co.uk/news/articles/cmy00ny6dre9o?at_medium=RSS&at_campaign=rss",
-      "summary": "Sick and dying pigs were sold to slaughterhouses at a discount in Harbin, a local newspaper found.",
-      "published_at": "2026-12-21T05:06:46Z",
-      "country_code": "CN",
-      "country_name": "China"
     },
     {
       "source": "BBC US & Canada",
@@ -834,17 +816,17 @@
     {
       "country_code": "US",
       "country_name": "United States",
-      "news_count": 23
-    },
-    {
-      "country_code": "GB",
-      "country_name": "United Kingdom",
-      "news_count": 6
+      "news_count": 25
     },
     {
       "country_code": "UA",
       "country_name": "Ukraine",
       "news_count": 6
+    },
+    {
+      "country_code": "GB",
+      "country_name": "United Kingdom",
+      "news_count": 5
     },
     {
       "country_code": "CA",
@@ -872,18 +854,13 @@
       "news_count": 4
     },
     {
-      "country_code": "ZA",
-      "country_name": "South Africa",
-      "news_count": 4
-    },
-    {
-      "country_code": "CN",
-      "country_name": "China",
+      "country_code": "KE",
+      "country_name": "Kenya",
       "news_count": 3
     },
     {
-      "country_code": "KE",
-      "country_name": "Kenya",
+      "country_code": "ZA",
+      "country_name": "South Africa",
       "news_count": 3
     },
     {
@@ -897,8 +874,8 @@
       "news_count": 2
     },
     {
-      "country_code": "ES",
-      "country_name": "Spain",
+      "country_code": "CN",
+      "country_name": "China",
       "news_count": 2
     },
     {
@@ -934,6 +911,11 @@
     {
       "country_code": "EG",
       "country_name": "Egypt",
+      "news_count": 1
+    },
+    {
+      "country_code": "ES",
+      "country_name": "Spain",
       "news_count": 1
     },
     {
