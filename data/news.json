@@ -1,12 +1,30 @@
 {
-  "generated_at": "2026-12-27T22:42:32Z",
+  "generated_at": "2026-12-28T02:30:09Z",
   "articles": [
     {
-      "source": "BBC US & Canada",
+      "source": "BBC Asia",
+      "title": "Indian courts have more than 50 million pending cases - can AI help?",
+      "url": "https://www.bbc.co.uk/news/articles/cj93rx4wy4dro?at_medium=RSS&at_campaign=rss",
+      "summary": "Adalat AI, Nyaay AI: Can AI help unclog India's courts and deliver quicker justice?",
+      "published_at": "2026-12-28T00:20:31Z",
+      "country_code": "IN",
+      "country_name": "India"
+    },
+    {
+      "source": "BBC World",
+      "title": "Zelensky hails strike on Russia using only Ukrainian ballistic and cruise missiles",
+      "url": "https://www.bbc.co.uk/news/articles/cx2447z85m8do?at_medium=RSS&at_campaign=rss",
+      "summary": "Ukraine's leader says the country has achieved its goal of putting its home-made ballistic missiles into operational use before the end of t…",
+      "published_at": "2026-12-27T23:05:52Z",
+      "country_code": "RU",
+      "country_name": "Russia"
+    },
+    {
+      "source": "BBC World",
       "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
       "url": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss",
       "summary": "Donald Trump said the bill will damage the US relationship with China, but that he will still allow it to move forward without his signature…",
-      "published_at": "2026-12-27T22:34:25Z",
+      "published_at": "2026-12-27T22:57:46Z",
       "country_code": "US",
       "country_name": "United States"
     },
@@ -74,7 +92,7 @@
       "country_name": "United States"
     },
     {
-      "source": "BBC World",
+      "source": "BBC Africa",
       "title": "Crowd crush kills 21 people waiting for food and Christmas gifts in Nigeria",
       "url": "https://www.bbc.co.uk/news/articles/cwp883p2qeg5o?at_medium=RSS&at_campaign=rss",
       "summary": "The incident comes a day after at least 19 people died in similar incidents in southern Nigeria.",
@@ -569,15 +587,6 @@
       "country_name": "United Kingdom"
     },
     {
-      "source": "BBC Asia",
-      "title": "I make unsettling, spiky outfits out of the tools I used as a child labourer",
-      "url": "https://www.bbc.co.uk/news/articles/credq33yx69vo?at_medium=RSS&at_campaign=rss",
-      "summary": "Abbas Mandegar showed his work at Paris Fashion Week this year, after escaping poverty as a child.",
-      "published_at": "2026-12-19T01:13:58Z",
-      "country_code": "FR",
-      "country_name": "France"
-    },
-    {
       "source": "BBC Africa",
       "title": "'I feel like a beggar' - the financial burden cancer patients face in Kenya",
       "url": "https://www.bbc.co.uk/news/articles/cme36n37y96yo?at_medium=RSS&at_campaign=rss",
@@ -829,6 +838,16 @@
       "news_count": 5
     },
     {
+      "country_code": "IN",
+      "country_name": "India",
+      "news_count": 5
+    },
+    {
+      "country_code": "RU",
+      "country_name": "Russia",
+      "news_count": 5
+    },
+    {
       "country_code": "CA",
       "country_name": "Canada",
       "news_count": 4
@@ -839,18 +858,8 @@
       "news_count": 4
     },
     {
-      "country_code": "IN",
-      "country_name": "India",
-      "news_count": 4
-    },
-    {
       "country_code": "IR",
       "country_name": "Iran",
-      "news_count": 4
-    },
-    {
-      "country_code": "RU",
-      "country_name": "Russia",
       "news_count": 4
     },
     {
@@ -876,11 +885,6 @@
     {
       "country_code": "CN",
       "country_name": "China",
-      "news_count": 2
-    },
-    {
-      "country_code": "FR",
-      "country_name": "France",
       "news_count": 2
     },
     {
@@ -916,6 +920,11 @@
     {
       "country_code": "ES",
       "country_name": "Spain",
+      "news_count": 1
+    },
+    {
+      "country_code": "FR",
+      "country_name": "France",
       "news_count": 1
     },
     {
