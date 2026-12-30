@@ -1,12 +1,39 @@
 {
-  "generated_at": "2026-12-29T18:58:22Z",
+  "generated_at": "2026-12-30T00:04:38Z",
   "articles": [
     {
       "source": "BBC World",
-      "title": "Three dead after storms in US northeast as West Coast braces for more severe weather",
+      "title": "Four dead after storms in US northeast as West Coast braces for more severe weather",
       "url": "https://www.bbc.co.uk/news/articles/cmeqqj05qlj4o?at_medium=RSS&at_campaign=rss",
       "summary": "After already being hit by severe storms last week, parts of the eastern US are struggling with power outages and flooded roads with the lat…",
-      "published_at": "2026-12-29T18:33:55Z",
+      "published_at": "2026-12-29T23:46:29Z",
+      "country_code": "US",
+      "country_name": "United States"
+    },
+    {
+      "source": "BBC World",
+      "title": "Cubans tell of anxiety and fears over what could follow US strikes",
+      "url": "https://www.bbc.co.uk/news/articles/crx22gw8891wo?at_medium=RSS&at_campaign=rss",
+      "summary": "The US strike on a Havana shipyard has left Cubans feeling uncertain about what will happen next.",
+      "published_at": "2026-12-29T21:34:32Z",
+      "country_code": "US",
+      "country_name": "United States"
+    },
+    {
+      "source": "BBC World",
+      "title": "US defends attack on Cuba after fierce criticism from China and Russia at emergency UN meeting",
+      "url": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss",
+      "summary": "UN Secretary General António Guterres accused the US of breaching international law with the strike.",
+      "published_at": "2026-12-29T20:40:58Z",
+      "country_code": "US",
+      "country_name": "United States"
+    },
+    {
+      "source": "BBC World",
+      "title": "Why has the US struck Cuba and what do we know so far?",
+      "url": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss",
+      "summary": "Trump says the US struck a naval facility in Havana after days of speculation that military action would be launched.",
+      "published_at": "2026-12-29T19:26:38Z",
       "country_code": "US",
       "country_name": "United States"
     },
@@ -18,15 +45,6 @@
       "published_at": "2026-12-29T16:44:33Z",
       "country_code": "FI",
       "country_name": "Finland"
-    },
-    {
-      "source": "BBC Latin America",
-      "title": "'It's bombs, not thunder': Cubans at home and abroad react to US attack",
-      "url": "https://www.bbc.co.uk/news/articles/ckn88ye6e4v5o?at_medium=RSS&at_campaign=rss",
-      "summary": "The Cuban government told its citizens to prepare for a possible US attack for years, but when it came, official reaction was slow.",
-      "published_at": "2026-12-29T15:34:34Z",
-      "country_code": "US",
-      "country_name": "United States"
     },
     {
       "source": "BBC Africa",
@@ -56,6 +74,15 @@
       "country_name": "United States"
     },
     {
+      "source": "BBC Africa",
+      "title": "England crumble to huge defeat in second Test",
+      "url": "https://www.bbc.co.uk/sport/cricket/articles/cq2dd4551l01o?at_medium=RSS&at_campaign=rss",
+      "summary": "England surrender to a chastening defeat in the second Test after their top order is steamrollered by South Africa at Centurion Park.",
+      "published_at": "2026-12-29T13:15:53Z",
+      "country_code": "GB",
+      "country_name": "United Kingdom"
+    },
+    {
       "source": "BBC Latin America",
       "title": "How is China reacting to US strikes on Cuba?",
       "url": "https://www.bbc.co.uk/news/videos/c61kkj8rkx1zo?at_medium=RSS&at_campaign=rss",
@@ -79,15 +106,6 @@
       "url": "https://www.bbc.co.uk/news/videos/ck5yy00gl0r1o?at_medium=RSS&at_campaign=rss",
       "summary": "BBC correspondent Samira Hussain reported from Miami's Little Havana as people celebrated the US launching strikes on Cuba.",
       "published_at": "2026-12-29T08:06:39Z",
-      "country_code": "US",
-      "country_name": "United States"
-    },
-    {
-      "source": "BBC World",
-      "title": "Why has the US struck Cuba and what do we know so far?",
-      "url": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss",
-      "summary": "Trump says the US struck a naval facility in Havana after days of speculation that military action would be launched.",
-      "published_at": "2026-12-29T05:18:53Z",
       "country_code": "US",
       "country_name": "United States"
     },
@@ -171,15 +189,6 @@
       "published_at": "2026-12-28T19:01:33Z",
       "country_code": "US",
       "country_name": "United States"
-    },
-    {
-      "source": "BBC Africa",
-      "title": "Brilliant Bedingham leaves England needing history",
-      "url": "https://www.bbc.co.uk/sport/cricket/articles/cqx22p5z2161o?at_medium=RSS&at_campaign=rss",
-      "summary": "England will need to make history to win the second Test against South Africa after an inspired 182 by David Bedingham on day three at Centu…",
-      "published_at": "2026-12-28T16:06:35Z",
-      "country_code": "GB",
-      "country_name": "United Kingdom"
     },
     {
       "source": "BBC Europe",
@@ -489,15 +498,6 @@
     },
     {
       "source": "BBC Asia",
-      "title": "Singapore bus driver shot dead by police after dramatic expressway chase",
-      "url": "https://www.bbc.co.uk/news/articles/ckq66lg6p7e0o?at_medium=RSS&at_campaign=rss",
-      "summary": "Police say 45 vehicles were damaged and 21 people were treated for non-life threatening injuries.",
-      "published_at": "2026-12-24T04:06:39Z",
-      "country_code": "SG",
-      "country_name": "Singapore"
-    },
-    {
-      "source": "BBC Asia",
       "title": "South Korea's 'divorce of the century' closes as court confirms $700m settlement",
       "url": "https://www.bbc.co.uk/news/articles/cmn44v8jndqvo?at_medium=RSS&at_campaign=rss",
       "summary": "The ruling ends the SK Group chairman's nine-year legal battle with his ex-wife.",
@@ -753,7 +753,7 @@
     {
       "country_code": "US",
       "country_name": "United States",
-      "news_count": 30
+      "news_count": 31
     },
     {
       "country_code": "GB",
@@ -816,11 +816,6 @@
       "news_count": 2
     },
     {
-      "country_code": "SG",
-      "country_name": "Singapore",
-      "news_count": 2
-    },
-    {
       "country_code": "BE",
       "country_name": "Belgium",
       "news_count": 1
@@ -873,6 +868,11 @@
     {
       "country_code": "SA",
       "country_name": "Saudi Arabia",
+      "news_count": 1
+    },
+    {
+      "country_code": "SG",
+      "country_name": "Singapore",
       "news_count": 1
     },
     {
