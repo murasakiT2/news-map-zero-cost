@@ -1,6 +1,78 @@
 {
-  "generated_at": "2026-12-31T08:22:22Z",
+  "generated_at": "2026-12-31T16:35:08Z",
   "articles": [
+    {
+      "source": "BBC World",
+      "title": "Why has the US banned Chinese cars?",
+      "url": "https://www.bbc.co.uk/news/articles/c6kgxrvmg0m7o?at_medium=RSS&at_campaign=rss",
+      "summary": "Are Chinese cars more advanced than those made in the US or do state subsidies make them cheaper?",
+      "published_at": "2026-12-31T15:16:36Z",
+      "country_code": "US",
+      "country_name": "United States"
+    },
+    {
+      "source": "BBC World",
+      "title": "Russia and Ukraine swap hundreds more prisoners as new year ceasefire under way",
+      "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
+      "summary": "A teenager was killed by a Russian drone in the Ukrainian city of Kharkiv on the first day of the 48-hour truce, the mayor said.",
+      "published_at": "2026-12-31T14:55:56Z",
+      "country_code": "RU",
+      "country_name": "Russia"
+    },
+    {
+      "source": "BBC World",
+      "title": "Iran warns it is 'locked and loaded', as Trump reportedly weighs major US strikes",
+      "url": "https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko?at_medium=RSS&at_campaign=rss",
+      "summary": "Oil prices jump more than 6% on the reports that the US president discussed resuming major combat operations at a meeting on Wednesday.",
+      "published_at": "2026-12-31T12:33:17Z",
+      "country_code": "US",
+      "country_name": "United States"
+    },
+    {
+      "source": "BBC World",
+      "title": "Tour bus crashes in Turkey, killing 23 and injuring 25",
+      "url": "https://www.bbc.co.uk/news/articles/cxg55q0zp831o?at_medium=RSS&at_campaign=rss",
+      "summary": "The vehicle had been travelling to Georgia for new year's celebrations before it plunged 50m down a slope.",
+      "published_at": "2026-12-31T11:08:35Z",
+      "country_code": "TR",
+      "country_name": "Turkey"
+    },
+    {
+      "source": "BBC World",
+      "title": "Al Jazeera cameraman killed in drone strike on hotel in Sudan",
+      "url": "https://www.bbc.co.uk/news/articles/cw0kkx3gdgz4o?at_medium=RSS&at_campaign=rss",
+      "summary": "Al-Tayeb Hassan died in an attack on a hotel, Al Jazeera says, amid reports of multiple explosions across Gedaref city.",
+      "published_at": "2026-12-31T10:52:37Z",
+      "country_code": "SD",
+      "country_name": "Sudan"
+    },
+    {
+      "source": "BBC World",
+      "title": "Nigerian singer surrenders to police after concert no-show sparks deadly rampage",
+      "url": "https://www.bbc.co.uk/news/articles/cm0rrzk28w1ko?at_medium=RSS&at_campaign=rss",
+      "summary": "There have been several deadly crowd-related incidents in Nigeria during the festive season.",
+      "published_at": "2026-12-31T10:26:02Z",
+      "country_code": "NG",
+      "country_name": "Nigeria"
+    },
+    {
+      "source": "BBC World",
+      "title": "UK woman trafficked to Epstein ranch, New Mexico investigation alleges",
+      "url": "https://www.bbc.co.uk/news/articles/c39ww88kpjpro?at_medium=RSS&at_campaign=rss",
+      "summary": "The commission is the first state-level legislative inquiry of its kind, and was scathing of past failures by law enforcement related to Eps…",
+      "published_at": "2026-12-31T10:11:44Z",
+      "country_code": "GB",
+      "country_name": "United Kingdom"
+    },
+    {
+      "source": "BBC World",
+      "title": "Cubans tell BBC in Havana they want lives to improve but question whether US strikes will help",
+      "url": "https://www.bbc.co.uk/news/articles/crvgg8qxqn5wo?at_medium=RSS&at_campaign=rss",
+      "summary": "Following the US airstrikes on Cuba, people on the island worry about what may lie in store.",
+      "published_at": "2026-12-31T08:35:33Z",
+      "country_code": "US",
+      "country_name": "United States"
+    },
     {
       "source": "BBC Europe",
       "title": "Ukrainians hope for respite ahead of new year ceasefire",
@@ -18,24 +90,6 @@
       "published_at": "2026-12-31T07:20:23Z",
       "country_code": "US",
       "country_name": "United States"
-    },
-    {
-      "source": "BBC World",
-      "title": "New year ceasefire between Russia and Ukraine appears to be holding",
-      "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
-      "summary": "The truce, which is due to remain in place until the evening of 1 January, follows deadly strikes from both sides.",
-      "published_at": "2026-12-31T06:49:42Z",
-      "country_code": "RU",
-      "country_name": "Russia"
-    },
-    {
-      "source": "BBC World",
-      "title": "Al Jazeera cameraman killed in drone strike on hotel in Sudan",
-      "url": "https://www.bbc.co.uk/news/articles/cw0kkx3gdgz4o?at_medium=RSS&at_campaign=rss",
-      "summary": "Al-Tayeb Hassan died in an attack on a hotel, Al Jazeera says, amid reports of multiple explosions across Gedaref city.",
-      "published_at": "2026-12-31T06:32:41Z",
-      "country_code": "SD",
-      "country_name": "Sudan"
     },
     {
       "source": "BBC Asia",
@@ -111,24 +165,6 @@
     },
     {
       "source": "BBC US & Canada",
-      "title": "Six dead during US East Coast storm as West Coast braces for own disruption",
-      "url": "https://www.bbc.co.uk/news/articles/cmeqqj05qlj4o?at_medium=RSS&at_campaign=rss",
-      "summary": "Parts of the eastern US have experienced power cuts, falling trees and road issues after a fresh round of severe weather.",
-      "published_at": "2026-12-30T12:01:59Z",
-      "country_code": "US",
-      "country_name": "United States"
-    },
-    {
-      "source": "BBC World",
-      "title": "Nigerian singer Seyi Vibez wanted by police after concert no-show sparks deadly rampage",
-      "url": "https://www.bbc.co.uk/news/articles/cm0rrzk28w1ko?at_medium=RSS&at_campaign=rss",
-      "summary": "There have been several deadly crowd-related incidents in Nigeria during the festive season.",
-      "published_at": "2026-12-30T11:56:25Z",
-      "country_code": "NG",
-      "country_name": "Nigeria"
-    },
-    {
-      "source": "BBC World",
       "title": "What reasons are US leaders giving for Cuba strikes?",
       "url": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss",
       "summary": "Trump says the US struck a naval facility in Havana after days of speculation that military action would be launched.",
@@ -209,7 +245,7 @@
       "country_name": "Nigeria"
     },
     {
-      "source": "BBC US & Canada",
+      "source": "BBC Latin America",
       "title": "Cuba backlash at UN meeting puts distance between US and European allies",
       "url": "https://www.bbc.co.uk/news/videos/cvgll0pk1pzzo?at_medium=RSS&at_campaign=rss",
       "summary": "The BBC's Tom Bateman explains how the emergency UN meeting seemed to put distance between US and its European allies.",
@@ -218,7 +254,7 @@
       "country_name": "United States"
     },
     {
-      "source": "BBC US & Canada",
+      "source": "BBC Latin America",
       "title": "'There has to be change' and 'They want to destroy us' - How people in Cuba feel after US strikes",
       "url": "https://www.bbc.co.uk/news/videos/c3qjjd9y514eo?at_medium=RSS&at_campaign=rss",
       "summary": "Trump announced on Monday that US forces had launched \"a precision strike\" on a shipyard in Havana.",
@@ -344,24 +380,6 @@
       "country_name": "Canada"
     },
     {
-      "source": "BBC Latin America",
-      "title": "How we got here: 7 moments that explain US-Cuba relations",
-      "url": "https://www.bbc.co.uk/news/videos/cmkggngw9n96o?at_medium=RSS&at_campaign=rss",
-      "summary": "After a US strike on Cuba, we look back at seven key moments that turned the two neighbours into enemies.",
-      "published_at": "2026-12-28T19:52:02Z",
-      "country_code": "US",
-      "country_name": "United States"
-    },
-    {
-      "source": "BBC Latin America",
-      "title": "Cuba hopes international pressure will prevent further US attacks",
-      "url": "https://www.bbc.co.uk/news/articles/c6vggm2gk4edo?at_medium=RSS&at_campaign=rss",
-      "summary": "Cuba is seeking to capitalise on growing international condemnation of the US strikes.",
-      "published_at": "2026-12-28T19:01:33Z",
-      "country_code": "US",
-      "country_name": "United States"
-    },
-    {
       "source": "BBC Middle East",
       "title": "Britons detained in Iran sign joint letter by Europeans appealing for help",
       "url": "https://www.bbc.co.uk/news/articles/c63ee1yv4gy0o?at_medium=RSS&at_campaign=rss",
@@ -385,15 +403,6 @@
       "url": "https://www.bbc.co.uk/news/articles/crn44yd9q1d5o?at_medium=RSS&at_campaign=rss",
       "summary": "What to know about Sheikh Hasina's attempt to return to Bangladesh, where she faces the death sentence.",
       "published_at": "2026-12-28T11:38:57Z",
-      "country_code": "BD",
-      "country_name": "Bangladesh"
-    },
-    {
-      "source": "BBC Asia",
-      "title": "Ousted PM Sheikh Hasina vows to try again after failed attempt to return to Bangladesh",
-      "url": "https://www.bbc.co.uk/news/articles/cm755z9y31plo?at_medium=RSS&at_campaign=rss",
-      "summary": "Despite facing a death sentence, the 79-year-old leader has said she wants to return from exile.",
-      "published_at": "2026-12-28T10:58:53Z",
       "country_code": "BD",
       "country_name": "Bangladesh"
     },
@@ -531,15 +540,6 @@
       "published_at": "2026-12-22T20:04:03Z",
       "country_code": "UA",
       "country_name": "Ukraine"
-    },
-    {
-      "source": "BBC Middle East",
-      "title": "Iran blames US for deadly drone strike in Iraq",
-      "url": "https://www.bbc.co.uk/news/articles/cm0rr81n0pn4o?at_medium=RSS&at_campaign=rss",
-      "summary": "The US has not yet commented on the accusation that it struck a car in southern Iraq on Monday, killing three Iranians and an Iraqi.",
-      "published_at": "2026-12-22T12:47:13Z",
-      "country_code": "US",
-      "country_name": "United States"
     },
     {
       "source": "BBC Middle East",
@@ -695,15 +695,6 @@
       "country_name": "Iran"
     },
     {
-      "source": "BBC Africa",
-      "title": "Inside the Russia-Africa summit in Moscow",
-      "url": "https://www.bbc.co.uk/news/videos/cj75pkypyw3zo?at_medium=RSS&at_campaign=rss",
-      "summary": "More than 20 heads of state arrived at the summit.",
-      "published_at": "2026-10-29T12:00:06Z",
-      "country_code": "RU",
-      "country_name": "Russia"
-    },
-    {
       "source": "BBC Middle East",
       "title": "How could Israel break election deadlock? Here are four scenarios",
       "url": "https://www.bbc.co.uk/news/articles/cm62y46d97wwo?at_medium=RSS&at_campaign=rss",
@@ -717,7 +708,7 @@
     {
       "country_code": "US",
       "country_name": "United States",
-      "news_count": 28
+      "news_count": 27
     },
     {
       "country_code": "IR",
@@ -725,14 +716,14 @@
       "news_count": 6
     },
     {
-      "country_code": "RU",
-      "country_name": "Russia",
-      "news_count": 6
-    },
-    {
       "country_code": "GB",
       "country_name": "United Kingdom",
-      "news_count": 4
+      "news_count": 5
+    },
+    {
+      "country_code": "RU",
+      "country_name": "Russia",
+      "news_count": 5
     },
     {
       "country_code": "IL",
@@ -743,11 +734,6 @@
       "country_code": "NG",
       "country_name": "Nigeria",
       "news_count": 4
-    },
-    {
-      "country_code": "BD",
-      "country_name": "Bangladesh",
-      "news_count": 2
     },
     {
       "country_code": "CA",
@@ -770,6 +756,11 @@
       "news_count": 2
     },
     {
+      "country_code": "TR",
+      "country_name": "Turkey",
+      "news_count": 2
+    },
+    {
       "country_code": "UA",
       "country_name": "Ukraine",
       "news_count": 2
@@ -777,6 +768,11 @@
     {
       "country_code": "AU",
       "country_name": "Australia",
+      "news_count": 1
+    },
+    {
+      "country_code": "BD",
+      "country_name": "Bangladesh",
       "news_count": 1
     },
     {
@@ -832,11 +828,6 @@
     {
       "country_code": "SY",
       "country_name": "Syria",
-      "news_count": 1
-    },
-    {
-      "country_code": "TR",
-      "country_name": "Turkey",
       "news_count": 1
     },
     {
