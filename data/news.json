@@ -1,14 +1,23 @@
 {
-  "generated_at": "2026-12-31T22:24:39Z",
+  "generated_at": "2027-01-01T02:58:11Z",
   "articles": [
     {
+      "source": "BBC Africa",
+      "title": "South Africans turn to drones to help tackle sky-high crime rate",
+      "url": "https://www.bbc.co.uk/news/articles/cwj33n44y14zo?at_medium=RSS&at_campaign=rss",
+      "summary": "South Africa has one of the world's crime rates - now security firms are taking to the skies to try and curb it.",
+      "published_at": "2027-01-01T00:38:44Z",
+      "country_code": "ZA",
+      "country_name": "South Africa"
+    },
+    {
       "source": "BBC World",
-      "title": "Fireworks, drones and bell tolling at new year celebrations across the world",
-      "url": "https://www.bbc.co.uk/news/videos/c3qjj4x7vvjeo?at_medium=RSS&at_campaign=rss",
-      "summary": "Large parts of Asia and the Middle East, including the United Arab Emirates, have welcomed 2027.",
-      "published_at": "2026-12-31T22:01:34Z",
-      "country_code": "AE",
-      "country_name": "United Arab Emirates"
+      "title": "Trump raises US auto tariffs on Canada in trade war escalation",
+      "url": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
+      "summary": "Experts say the levies could disrupt North America's automotive sector - the second-largest in the world behind China.",
+      "published_at": "2026-12-31T23:49:15Z",
+      "country_code": "US",
+      "country_name": "United States"
     },
     {
       "source": "BBC World",
@@ -56,7 +65,7 @@
       "country_name": "United States"
     },
     {
-      "source": "BBC US & Canada",
+      "source": "BBC Asia",
       "title": "Why has the US banned Chinese cars?",
       "url": "https://www.bbc.co.uk/news/articles/c6kgxrvmg0m7o?at_medium=RSS&at_campaign=rss",
       "summary": "Are Chinese cars more advanced than those made in the US or do state subsidies make them cheaper?",
@@ -182,7 +191,7 @@
       "country_name": "Ukraine"
     },
     {
-      "source": "BBC World",
+      "source": "BBC Asia",
       "title": "New Dune film to be released in China despite cancellation of premiere",
       "url": "https://www.bbc.co.uk/news/articles/cvzeede52dldo?at_medium=RSS&at_campaign=rss",
       "summary": "The premiere was reportedly cancelled after the costume designer said an outfit was inspired by the exiled Tibetan leader, the Dalai Lama.",
@@ -726,7 +735,7 @@
     {
       "country_code": "US",
       "country_name": "United States",
-      "news_count": 28
+      "news_count": 29
     },
     {
       "country_code": "IR",
@@ -784,9 +793,9 @@
       "news_count": 2
     },
     {
-      "country_code": "AE",
-      "country_name": "United Arab Emirates",
-      "news_count": 1
+      "country_code": "ZA",
+      "country_name": "South Africa",
+      "news_count": 2
     },
     {
       "country_code": "AU",
@@ -856,11 +865,6 @@
     {
       "country_code": "TW",
       "country_name": "Taiwan",
-      "news_count": 1
-    },
-    {
-      "country_code": "ZA",
-      "country_name": "South Africa",
       "news_count": 1
     }
   ]
