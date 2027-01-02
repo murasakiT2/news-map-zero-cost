@@ -1,8 +1,35 @@
 {
-  "generated_at": "2027-01-02T00:22:16Z",
+  "generated_at": "2027-01-02T06:52:45Z",
   "articles": [
     {
       "source": "BBC World",
+      "title": "What we know about US and Israel's latest strikes on Iran",
+      "url": "https://www.bbc.co.uk/news/articles/ck9ddqxx042do?at_medium=RSS&at_campaign=rss",
+      "summary": "US says it dropped the 'Mother of All Bombs' on Iran, reported to be their most powerful non-nuclear munition.",
+      "published_at": "2027-01-02T06:21:36Z",
+      "country_code": "US",
+      "country_name": "United States"
+    },
+    {
+      "source": "BBC World",
+      "title": "Analysis: Trump reignites Iran war and readies for fight with Congress",
+      "url": "https://www.bbc.co.uk/news/articles/cmkggry0lkxgo?at_medium=RSS&at_campaign=rss",
+      "summary": "The president has launched major military actions in Cuba and Iran just days before Democrats take control of Congress, writes Anthony Zurch…",
+      "published_at": "2027-01-02T03:28:53Z",
+      "country_code": "IR",
+      "country_name": "Iran"
+    },
+    {
+      "source": "BBC World",
+      "title": "'Elbows up': How Carney's Canada is pushing back against Trump",
+      "url": "https://www.bbc.co.uk/news/articles/crq8ljw2wx9xo?at_medium=RSS&at_campaign=rss",
+      "summary": "Can Canada resist the pressure from its next-door neighbour, asks Lyse Doucet.",
+      "published_at": "2027-01-02T01:47:25Z",
+      "country_code": "CA",
+      "country_name": "Canada"
+    },
+    {
+      "source": "BBC Middle East",
       "title": "Burnham urged alternative to Iran strikes in Trump call, No 10 says",
       "url": "https://www.bbc.co.uk/news/articles/cv4gg681zw37o?at_medium=RSS&at_campaign=rss",
       "summary": "BBC News has been told British bases were not used in the US strikes on Friday evening.",
@@ -45,15 +72,6 @@
       "published_at": "2027-01-01T14:39:55Z",
       "country_code": "RU",
       "country_name": "Russia"
-    },
-    {
-      "source": "BBC World",
-      "title": "Trump raises US auto tariffs on Canada in trade war escalation",
-      "url": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
-      "summary": "Experts say the levies could disrupt North America's automotive sector - the second-largest in the world behind China.",
-      "published_at": "2027-01-01T04:10:27Z",
-      "country_code": "US",
-      "country_name": "United States"
     },
     {
       "source": "BBC Africa",
@@ -444,15 +462,6 @@
     },
     {
       "source": "BBC Asia",
-      "title": "Why Sheikh Hasina's attempt to return is dividing Bangladesh",
-      "url": "https://www.bbc.co.uk/news/articles/crn44yd9q1d5o?at_medium=RSS&at_campaign=rss",
-      "summary": "What to know about Sheikh Hasina's attempt to return to Bangladesh, where she faces the death sentence.",
-      "published_at": "2026-12-28T11:38:57Z",
-      "country_code": "BD",
-      "country_name": "Bangladesh"
-    },
-    {
-      "source": "BBC Asia",
       "title": "Indian courts have more than 50 million pending cases - can AI help?",
       "url": "https://www.bbc.co.uk/news/articles/cj93rx4wy4dro?at_medium=RSS&at_campaign=rss",
       "summary": "Adalat AI, Nyaay AI: Can AI help unclog India's courts and deliver quicker justice?",
@@ -740,7 +749,7 @@
     {
       "country_code": "IR",
       "country_name": "Iran",
-      "news_count": 6
+      "news_count": 7
     },
     {
       "country_code": "GB",
@@ -758,14 +767,14 @@
       "news_count": 4
     },
     {
-      "country_code": "NG",
-      "country_name": "Nigeria",
+      "country_code": "CA",
+      "country_name": "Canada",
       "news_count": 3
     },
     {
-      "country_code": "CA",
-      "country_name": "Canada",
-      "news_count": 2
+      "country_code": "NG",
+      "country_name": "Nigeria",
+      "news_count": 3
     },
     {
       "country_code": "FR",
@@ -800,11 +809,6 @@
     {
       "country_code": "AU",
       "country_name": "Australia",
-      "news_count": 1
-    },
-    {
-      "country_code": "BD",
-      "country_name": "Bangladesh",
       "news_count": 1
     },
     {
